@@ -26,6 +26,7 @@
         "answerOptions": [
       { "answerText": "cuenta con la superficie más baja del planeta (por debajo del nivel del mar)", "isCorrect": true },
       { "answerText": "es en su mayoría desértica", "isCorrect": true },
+      { "answerText": "contiene el lago más salado del planeta (llamado mar)", "isCorrect": true },      
       { "answerText": "estaba deshabitada, por lo que les resulto sencillo instalarse.", "isCorrect": false }, 
       { "answerText": "incluye Egipto y Babilonia", "isCorrect": false }
     ],
