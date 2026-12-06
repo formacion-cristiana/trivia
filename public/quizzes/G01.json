@@ -1,74 +1,172 @@
+
 {
   "id": "G01",
   "title": "EN EL PRINCIPIO DIOS CREÓ\n\n(Gn 1 & Jn 1)",
-  "date":"",
-  "comment":"",
+  "date": "",
+  "comment": "El primer signo de amor",
   "questions": [
+    {
+      "type": "true-false",
+      "questionText": "La ciencia entiende que el universo existe desde siempre.",
+      "correctAnswer": false,
+      "tip": "La teoría del Big Bang describe la expansión del universo a partir de un estado extremadamente caliente y denso. La cosmología científica estudia su evolución, pero no determina por sí sola si existe un Creador.",
+      "reflect": "* ¿Alguna vez te preguntaste por qué existe algo en lugar de no existir absolutamente nada?"
+    },
+{
+  "type": "true-false",
+  "questionText": "El Hinduismo, el Budismo y algunas corrientes del Taoísmo conciben el universo o los mundos como parte de procesos cíclicos eternos de aparición, existencia y desaparición.",
+  "correctAnswer": true,
+  "tip": "A diferencia de la concepción bíblica de una creación con un principio y un fin, diversas tradiciones orientales entienden el cosmos mediante ciclos que se repiten.\n\n**HINDUISMO:** En ciertas corrientes se distinguen tres momentos:\n\n• Srishti: manifestación o creación del universo.\n\n• Sthiti: conservación y mantenimiento del orden cósmico.\n\n• Pralaya: disolución o reabsorción del universo en un estado primordial, antes de una nueva manifestación.\n\nEstos procesos se asocian tradicionalmente con Brahmá (creación), Visnú (conservación) y Shiva (disolución).\n\n**BUDISMO:** Los sistemas de mundos atraviesan grandes ciclos (*kalpas*) con cuatro etapas: formación, permanencia, destrucción y vacío. No hay un Dios creador que origine estos procesos. Tampoco se habla propiamente de una creación desde la nada.\n\n**TAOÍSMO:** El Tao es el principio primordial del que surgen las múltiples realidades mediante procesos de diferenciación y transformación, especialmente a través del yin y el yang. Algunas corrientes taoístas religiosas incorporan también ciclos de formación y desaparición de eras cósmicas.\n\n**Una distinción importante:** creación no es exactamente lo mismo que manifestación. La creación puede significar dar existencia a algo que antes no existía; la manifestación supone que algo que estaba en estado no manifiesto aparece. Del mismo modo, destrucción puede sugerir aniquilación, mientras que disolución suele indicar que las formas existentes se desintegran o reabsorben en un estado primordial.\n\nPor eso, estas tradiciones no necesariamente entienden que el universo sea aniquilado y creado nuevamente desde la nada, sino que atraviesa transformaciones y ciclos de aparición y desaparición.",
+  "reflect": "* ¿Te resulta más natural imaginar que todo lo que existe siempre existió, o que hubo un momento en que nada existía fuera de Dios?"
+},
     {
       "type": "true-false",
       "questionText": "El concepto de un único Dios creador fue introducido por los Judíos.",
       "correctAnswer": true,
-      "tip":"Gn 1,1 `En el principio Dios creó`\n\n",
-      "reflect":""
+      "tip": "Gn 1,1 `En el principio Dios creó el cielo y la tierra.`\n\nLas tres grandes religiones monoteístas son el Judaísmo, el Cristianismo y el Islam.\n\nLas civilizaciones antiguas ya tenían relatos de dioses creadores, e incluso existieron experiencias de culto exclusivo a una divinidad. La particularidad de la fe bíblica es afirmar que Yahvé es el único Dios verdadero, creador y señor de toda la realidad. Esta comprensión se expresa con especial claridad en los profetas, particularmente en Isaías 40–48, e.g.\n\nIs 45,5 `«Yo soy el Señor, y no hay otro; fuera de mí no hay Dios»`.",
+      "reflect": "* ¿Qué cambia en tu manera de mirar el mundo cuando reconocés que todo lo que existe tiene un único Creador?"
     },
-    {
+        {
       "type": "true-false",
       "questionText": "En el instante en que Dios crea el universo se produce un cambio en Dios.",
       "correctAnswer": false,
-      "tip":"Gn 1,1 `En el principio Dios creó`\n\nSanto Tomás de Aquino nos enseña que Dios es acto puro y potencia nula.\n\nSal 102,26-28 `al principio cimentaste la tierra, y el cielo es obra de tus manos. Ellos perecerán, tú permaneces; se gastarán como la ropa, serán como un vestido que se muda. Tú, en cambio, eres siempre el mismo, tus años no se acabarán.`",
-      "reflect":""
+      "tip": "Gn 1,1 `En el principio Dios creó`\n\nSanto Tomás de Aquino nos enseña que Dios es acto puro y potencia nula (en contraste con una criratura cuya potencia se va desarrollando en el tiempo).\n\nSal 102,26-28 `Al principio cimentaste la tierra, y el cielo es obra de tus manos. Ellos perecerán, tú permaneces; se gastarán como la ropa, serán como un vestido que se muda. Tú, en cambio, eres siempre el mismo, tus años no se acabarán.`",
+      "reflect": "* ¿Alguna vez sentiste que tenías que ganarte el amor de Dios?\n\n* ¿Qué cambia al comprender que Dios no te ama por lo que podés darle?"
+    },   
+    {
+      "type": "multiple-choice",
+      "questionText": "¿Cuáles facultades humanas se ven efectivas en Dios al considerar que Dios es ÚNICO y es CREADOR?",
+      "answerOptions": [
+        {
+          "answerText": "Capacidad de amar y sacrificar",
+          "isCorrect": false
+        },
+        {
+          "answerText": "Capacidad de elegir y obrar",
+          "isCorrect": true
+        },
+        {
+          "answerText": "Capacidad de percibir y sentir",
+          "isCorrect": false
+        },
+        {
+          "answerText": "Capacidad de pensar y hablar",
+          "isCorrect": false
+        }
+      ],
+      "tip": "Gn 1,1 `En el principio Dios creó`\n\nJn 1,3 `Todas las cosas fueron hechas por medio de él y sin él no se hizo nada de todo lo que existe.`\n\nIs 44,6 `«Yo soy el primero y yo soy el último; fuera de mí no hay Dios».`\n\nComo Dios es único podemos concluir que nadie lo obligó.\n\nConsiderar solo el hecho de que existe un único Dios creador excluye la noción de una creación necesariamente bella, ordenada, con sentido o habitada por seres inteligentes con libre albedrío. Dios podría crear algo desastrozo u horrible.",
+      "reflect": "Si Dios no necesitaba crear y tampoco te necesitaba a vos, tu existencia es un regalo y no una obligación.\n\n* ¿Qué sensación te genera saberte innecesario para Dios, pero querido por Él?\n* ¿Hay algo en tu vida que todavía sentís que tenés que demostrar para merecer amor?"
+    }, 
+    {
+      "type": "true-false",
+      "questionText": "Si Dios no es perverso, la existencia de una creación contingente es el primer signo de Amor de Dios para con la creación.",
+      "correctAnswer": true,
+      "tip": "1 Jn 4,8 `Dios es amor.`\n\nLa creación es un acto libre de Dios. No crea por necesidad ni para completar algo que le falta. La existencia de las criaturas es un don gratuito.",
+      "reflect": "Si tu existencia es un regalo que nunca podrías haberte dado a vos mismo:\n\n* ¿Vivís tu vida como un regalo o como algo que te pertenece por derecho?\n* ¿Qué cambiaría en tu manera de vivir si cada día lo recibieras como un don?"
     },
-  {
-    "type": "multiple-choice",
-    "questionText": "¿Cuales facultades humanas se ven efectivas solo en el hecho de que un ÚNICO Dios es CREADOR?",
-    "answerOptions": [
-      { "answerText": "Capacidad de amar y sacrificar", "isCorrect": false },
-      { "answerText": "Capacidad de elegir y obrar", "isCorrect": true },
-      { "answerText": "Capacidad de percibir y sentir", "isCorrect": false},
-      { "answerText": "Capacidad de pensar y hablar", "isCorrect": false }
-    ],
-    "tip":"Gn 1,1 `En el principio Dios creó`\n\nJn 1,3 `Todas las cosas fueron hechas por medio de 'Dios' y sin 'Dios' no se hizo nada de todo lo que existe.`\n\nConsiderar solo el hecho de que existe un Dios creador excluye la noción de una creación bella, ordenada, con sentido o la existencia de seres inteligentes con libre alberio; i.e. Dios podría crear un mamarracho.",
-    "reflect":"Si Dios elige crear, implica que la creación es contingente, i.e. podría no haber existido.\n\n* ¿Qué sensación te genera saberte innecesario?"
-  }, 
-
-      {
-    "type": "multiple-choice",
-    "questionText": "¿Qué existía 'antes' del principio?",
-    "answerOptions": [
-      { "answerText": "Dios", "isCorrect": true },
-      { "answerText": "Dios y los ángeles", "isCorrect": false },
-      { "answerText": "Dios y el caldo primitivo", "isCorrect": false},
-      { "answerText": "Dios y el espacio", "isCorrect": false }
-    ],
-    "tip":"Gn 1,1 `En el principio Dios creó`.\n\nEl hecho de que exista un principio de la creación implica que Dios creo de la nada, i.e. 'antes' de la creación no había creación, solo creador.\n\nJn 1,3 `Todas las cosas fueron hechas por medio de 'Dios' y sin 'Dios' no se hizo nada de todo lo que existe.`\n\n",
-    "reflect":""
-  }, 
-          {
-    "type": "multiple-choice",
-    "questionText": "Jn 1,1 `En el principio existía _______, y ______ estaba junto a Dios, y _______ era Dios`\n\n¿Cuales términos corresponden al prólogo del Evangelio de San Juan?",
-    "answerOptions": [
-      { "answerText": "La Creación (El Creado)", "isCorrect": false},
-      { "answerText": "El Desorden (El Caos)", "isCorrect": false },
-      { "answerText": "La Energía (La Fuente)", "isCorrect": false },
-      { "answerText": "La Palabra (El Logos)", "isCorrect": true },
-      { "answerText": "El Universo (El Cosmos)", "isCorrect": false}
-
-    ],
-    "tip":"",
-    "reflect":""
-  },
-  {
-    "type": "multiple-choice",
-    "questionText": "¿Cuáles letras griegas simbolizan el principio?",
-    "answerOptions": [
-      { "answerText": "A", "isCorrect": true },
-      { "answerText": "⍺", "isCorrect": true },
-      { "answerText": "𝝉", "isCorrect": false},      
-      { "answerText": "⍵", "isCorrect": false},
-      { "answerText": "Ω", "isCorrect": false }
-    ],
-    "tip":"El comienzo del Génesis y del Apocalipsis:\n\nGn 1,1 `En el principio Dios creó el cielo y la tierra.`\n\nAp 1,8 `Dice el Señor Dios: «Yo soy el Alfa y la Omega, el que es, el que era y ha de venir, el todopoderoso».`\n\n",
-    "reflect":"Juan escribe en los últimos capítulos del Apocalipsis:\n\nAp 21,6 `Y me dijo: «Hecho está. Yo soy el Alfa y la Omega, el principio y el fin. Al que tenga sed yo le daré de la fuente del agua de la vida gratuitamente».`\n\nAp 22,13 `Y me dijo: «...Yo soy el Alfa y la Omega, el principio y el fin, el primero y el último».`\n\n* ¿Quién le habla a Juan?"
-  }
-    ]
- }
+    {
+      "type": "multiple-choice",
+      "questionText": "¿Cuáles letras griegas simbolizan el principio?",
+      "answerOptions": [
+        {
+          "answerText": "A",
+          "isCorrect": true
+        },
+        {
+          "answerText": "⍺",
+          "isCorrect": true
+        },
+        {
+          "answerText": "𝝉",
+          "isCorrect": false
+        },
+        {
+          "answerText": "⍵",
+          "isCorrect": false
+        },
+        {
+          "answerText": "Ω",
+          "isCorrect": false
+        }
+      ],
+      "tip": "El comienzo del Génesis y del Apocalipsis:\n\nGn 1,1 `En el principio Dios creó el cielo y la tierra.`\n\nAp 1,8 `Dice el Señor Dios: «Yo soy el Alfa y la Omega, el que es, el que era y ha de venir, el todopoderoso».`\n\nTambién lo menciona el profeta Isaías:\n\nIs 44,6 `«Yo soy el primero y yo soy el último; fuera de mí no hay Dios».`",
+      "reflect": "Juan escribe en los últimos capítulos del Apocalipsis:\n\nAp 21,6 `Y me dijo: «Hecho está. Yo soy el Alfa y la Omega, el principio y el fin. Al que tenga sed yo le daré de la fuente del agua de la vida gratuitamente».`\n\nAp 22,13 `Yo soy el Alfa y la Omega, el principio y el fin, el primero y el último.`\n\n* ¿Quién le habla a Juan?\n* Si Dios es el principio y el fin de todo, ¿qué lugar ocupa en tu propia historia?\n* ¿Hay alguna parte de tu vida que todavía intentás vivir como si Dios no estuviera presente?"
+    },
+    {
+      "type": "multiple-choice",
+      "questionText": "¿Qué existía 'antes' del principio?",
+      "answerOptions": [
+        {
+          "answerText": "Dios",
+          "isCorrect": true
+        },
+        {
+          "answerText": "Dios y los ángeles",
+          "isCorrect": false
+        },
+        {
+          "answerText": "Dios y el caldo primitivo",
+          "isCorrect": false
+        },
+        {
+          "answerText": "Dios y el espacio",
+          "isCorrect": false
+        }
+      ],
+      "tip": "Gn 1,1 `En el principio Dios creó`.\n\nEl hecho de que exista un principio de la creación implica que Dios creó de la nada, es decir, antes de la creación no había creación, solo Creador.\n\nJn 1,3 `Todas las cosas fueron hechas por medio de él y sin él no se hizo nada de todo lo que existe.`",
+      "reflect": "* ¿Has creado algo con cierta complejidad? (e.g. un poema, un diseño, un mueble)\n¿Has pensado antes de crearlo?\n\n* ¿Te resulta fácil entender que Dios te pensó antes de crearte?\n¿Pensás que te pensó con un sentido o sin sentido?"
+    },
+    {
+      "type": "multiple-choice",
+      "questionText": "Jn 1,1 `En el principio existía _______, y ______ estaba junto a Dios, y _______ era Dios`\n\n¿Cuáles términos corresponden al prólogo del Evangelio de San Juan?",
+      "answerOptions": [
+        {
+          "answerText": "La Creación (El Creado)",
+          "isCorrect": false
+        },
+        {
+          "answerText": "El Desorden (El Caos)",
+          "isCorrect": false
+        },
+        {
+          "answerText": "La Energía (La Fuente)",
+          "isCorrect": false
+        },
+        {
+          "answerText": "La Palabra (El Logos)",
+          "isCorrect": true
+        },
+        {
+          "answerText": "El Universo (El Cosmos)",
+          "isCorrect": false
+        }
+      ],
+      "tip": "El prólogo de Juan comienza evocando el comienzo del Génesis.\n\nGn 1,1 `En el principio Dios creó...`\n\nJn 1,1 `En el principio existía el Verbo, y el Verbo estaba junto a Dios, y el Verbo era Dios.`",
+      "reflect": "Dios crea mediante su Palabra. En el Evangelio de Juan descubrimos que esa Palabra no es simplemente un sonido o una orden, sino una Persona.\n\n* ¿Qué diferencia hay entre creer en un Dios que simplemente da origen al universo y creer en un Dios que quiere comunicarse con su creación?"
+    },
+    {
+      "type": "multiple-choice",
+      "questionText": "Gn 1,31 `Dios miró todo lo que había hecho, y vio que era muy bueno.` Y sin embargo existe el mal. ¿Cuáles facultades humanas justifican y potencian la existencia del mal?",
+      "answerOptions": [
+        {
+          "answerText": "Capacidad de amar y sacrificar",
+          "isCorrect": false
+        },
+        {
+          "answerText": "Capacidad de elegir y obrar",
+          "isCorrect": true
+        },
+        {
+          "answerText": "Capacidad de percibir y sentir",
+          "isCorrect": false
+        },
+        {
+          "answerText": "Capacidad de pensar y hablar",
+          "isCorrect": false
+        }
+      ],
+  "tip": "Dios creó al ser humano bueno y lo dotó de libertad. Esta libertad le permite elegir entre el bien y el mal, y actuar de acuerdo con sus decisiones.\n\n**LIBERTAD:** Es la capacidad de decidir y orientar voluntariamente los propios actos.\n\n**LIBRE ALBEDRÍO:** Es la capacidad de elegir entre distintas posibilidades. Podemos elegir el bien, pero también rechazarlo y obrar mal.\n\n**EL MAL MORAL:** No fue creado por Dios como algo bueno, sino que aparece cuando la voluntad humana elige apartarse del bien. Por eso, la posibilidad de pecar está vinculada a la libertad, aunque el pecado no sea el propósito de la libertad.\n\nDios no creó al hombre para que pecara, sino para que pudiera amar libremente. Sin libertad, el amor no sería una respuesta voluntaria.",
+  "reflect": "* ¿Alguna vez hiciste algo que sabías que estaba mal, aun teniendo la posibilidad de elegir lo contrario?\n* ¿Por qué creés que Dios prefirió darnos la libertad, aun sabiendo que podíamos utilizarla para hacer el mal?\n* ¿En qué se diferencia hacer el bien por obligación de elegirlo libremente por amor?"
+    }
+  ]
+}
