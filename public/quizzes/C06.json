@@ -7,7 +7,7 @@
 
       {
     "type": "ordering",
-    "image": "images/timeline-historia-pueblo-israel-iglesia.png", 
+    "image": "images/timeline-israel.png", 
     "questionText": "El evangelio de Mateo empieza `Genealogía de Jesucristo, hijo de David, hijo de Abraham:`\n\nCómo hijo de Abraham, Jesús hereda una familia numerosa como las estrellas, prometida por Dios a Abraham (Gn 22,17). \n\nComo hijo de David, Jesús hereda el linaje real, prometido por Dios a David (2Sm 7,11)\n\nOrdenar temporalmente la genealogía de Jesús separada cada 14 generaciones (Mt 1,17):",
     "correctAnswer": ["Abraham - Padre de multitudes", "David - Linaje eterno ","ZoroBabel - desterrado en Babilonia (resto de Israel)", "Jesús - Cristo (EL úngido predilecto)"],
     "tip":"Mt 1,17 `El total de las generaciones es, por lo tanto: desde Abraham hasta David, catorce generaciones; desde David hasta el destierro en Babilonia, catorce generaciones; desde el destierro en Babilonia hasta Cristo, catorce generaciones.`\n\nEl ángel le cuenta a María sobre su hijo:\n\nLc 1,32 `El Señor Dios le dará el trono de David, su padre, reinará sobre la casa de Jacob para siempre y su reino no tendrá fin».`(Jacob es Israel, nieto de Abraham.)\n\nDe todos los descendientes de Abraham (i.e. aquellos que creen en Jesús Salvador), los descendientes de David serán sus gobernantes (poseerán el trono).\n\n",
@@ -104,7 +104,7 @@
 
           {
         "type": "matching",
-        "image": "images/timeline-historia-pueblo-israel-iglesia.png", 
+        "image": "images/timeline-israel.png", 
         "questionText": "Caracterizar la historia del pueblo judio separada cada 14 generaciones:",
             "columns": ["Época", "Ministerio","Pueblo ...","Pueblo ..."],
         "correctAnswer": [
@@ -115,7 +115,7 @@
         "tip":"Primero se forma el pueblo en una nación/reino, luego se divide en dos (sur y norte) y luego es conquistado y se dispersa. Cuando su territorio es gobernado por otros pueblos (asirios, persas, romanos) se convierte en un pueblo religioso\n\nIdólatra: que venera dioses ajenos."
       },       {
         "type": "matching",
-        "image": "images/timeline-historia-pueblo-israel-iglesia.png", 
+        "image": "images/timeline-israel.png", 
         "questionText": "Caracterizar a los profetas de Israel en cuanto a su época, a los destinatarios de sus mensajes y un punto importante de sus mensajes (Ex 34,27; 1Re 18,21; Mt 3,7)",
         "columns": ["Época","Profeta", "¿A quién corregía?","Señalaban"],
         "correctAnswer": [
