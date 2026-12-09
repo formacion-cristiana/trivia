@@ -8,7 +8,7 @@
     "type": "ordering",
     "image": "images/timeline-historia-de-la-humanidad.png", 
     "questionText": "En Mateo 1,21 el ángel le anuncia a José que su hijo será el Salvador.\n\nEn Mateo 3,10 Juan Bautista anuncia que el que viene detrás de el hará justicia.\n\nEn la carta a los Colosenses 1,16 Pablo dice que en Dios Hijo fueron creadas todas las cosas.\n\nOrdenar temporalmente el camino cristiano de la Humanidad:",
-    "correctAnswer": ["Dios crea: Creación 🗣️🌎 (α)", "Dios salva: Salvación ☦ (τ)","Dios juzga: Parusía ⚖️ (ω)"],
+    "correctAnswer": ["Dios crea: Creación 🗣️🌎 (α)", "Dios salva: Redención ☦ (τ)","Dios juzga: Parusía ⚖️ (ω)"],
     "tip":"Gn 1:1 `En el principio Dios creó el cielo y la tierra`\n\nCol 1 16,18 `porque en él fueron creadas todas las cosas, tanto en el cielo como en la tierra * todo fue creado por medio de él y para él. El existe antes que todas las cosas y todo subsiste en él. *El es el Principio, `\n\n---\n\nEl ángel le dice a José: Mt 1,21 `Ella dará a luz un hijo, a quien pondrás el nombre de Jesús, porque él salvará a su Pueblo de todos sus pecados».`\n\nÉl nómbre Jesús viene de JeSHUA, 'SHUA' en hebreo significa 'salvación', Jesús significa 'Dios salva'\n\n---\n\nJuan Bautista anuncia la parusía y juicio final en Mt 3,10 `el árbol que no produce buen fruto será cortado y arrojado al fuego. * El que viene detrás de mi * los bautizará en el Espíritu Santo y en el fuego. Tiene en su mano la horquilla y limpiará su era: recogerá su trigo en el granero y quemará la paja en un fuego inextinguible».`\n\n",
       "reflect":"¿Qué creás? o ¿dónde sos creativo?\n\n¿con la voz y el lenguaje? (cuentos, canciones, teorías),\n\n¿con las manos y herramientas? (manualidades, música, comidas, máquinas),\n\n¿con objetivos y gente? (e.g. trabajo, equipos, vínculos)\n\n---\n\n¿A quién ayudas?\n\n¿Has 'salvado' a alguien de una emergencia?\n\n---\n\n¿Sos responsable de decirle a alguien si hace las cosas bien o mal? (e.g. en el trabajo o la familia)\n\n¿Cómo corregis los errores -tuyos y de los demás-? (castigando, excluyendo, perdonando)"
     },
@@ -21,7 +21,7 @@
     "columns": ["Hito Cristiano","Ministerio Bautismal","Función Ministerial","Objeto de cuidado"],
     "correctAnswer": [
           ["Creación 🌎 (α)","Rey","Administrar", "las riquezas (de la creación)"],
-          ["Salvación ☦ (τ)","Sacerdote","Salvar","las almas (de los hombres)"],
+          ["Redención ☦ (τ)","Sacerdote","Salvar","las almas (de los hombres)"],
           ["Juicio Final ⚖️ (ω)","Profeta","Señalar","la ley (de Dios)"]
         ],
        "reflect":"¿Te considerás ordenado en la administración de los bienes familiares?\n\n---\n\n¿Has rezado por el alma de un familiar difunto)\n\n---\n\n¿Le has señalado a algún familiar que su conducta va en contra de lo que dice la palabra de Dios?"
