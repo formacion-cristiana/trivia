@@ -1,0 +1,40 @@
+{
+  "id": "G07",
+  "title": "EN EL FIN DIOS NOS SANTIFICÓ\n\n(Ap 22)",
+  "date":"",
+  "comment":"Apocalipsis, Gnosis, Revelación",
+  "questions": [
+        {
+      "type": "true-false",
+      "questionText": "En el primero y segundo relato de la creación el varón y la mujer se crean simultáneamente.",
+      "correctAnswer": false,
+      "tip": "Gn 1,27 `Y creó Dios al hombre a su imagen, a imagen de Dios lo creó, varón y mujer los creó.`\n\nGn 2,21-22 `Entonces el Señor Dios hizo caer un letargo sobre el hombre, que se durmió; le sacó una costilla, y le cerró el sitio con carne. Y el Señor Dios formó, de la costilla que había sacado del hombre, una mujer, y se la presentó al hombre.`",
+      "reflect": "¿Reconoces en el otro una dignidad igual a la tuya? ¿Tus relaciones se basan en el respeto, la igualdad y la entrega, o en la superioridad y el dominio?"
+    },
+    {
+      "type": "multiple-choice",
+      "questionText": "Gn 2,18.21-24\n\n«No es bueno que el hombre esté solo».\n\n¿Qué revela la creación de la mujer y el encuentro entre el hombre y la mujer?",
+      "answerOptions": [
+        { "answerText": "Que el ser humano está llamado a la comunión y a la entrega recíproca.", "isCorrect": true },
+        { "answerText": "Que el ser humano puede alcanzar su plenitud sin relacionarse con los demás.", "isCorrect": false },
+        { "answerText": "Que la mujer es una creación inferior al hombre.", "isCorrect": false },
+        { "answerText": "Que las relaciones humanas existen solamente para satisfacer necesidades individuales.", "isCorrect": false }
+      ],
+      "tip": "Gn 2,18 `El Señor Dios se dijo: «No es bueno que el hombre esté solo; voy a hacerle alguien como él, que le ayude».`\n\nGn 2,24 `Por eso abandonará el varón a su padre y a su madre, se unirá a su mujer y serán los dos una sola carne.`",
+      "reflect": ""
+    },
+  {
+    "type": "multiple-choice",
+    "questionText": "Gn 2,24 `Abandonará el varón a su padre y a su madre, se unirá a su mujer y serán los dos una sola carne.`Si Jesús es el Hijo de 'Hombre' (Hijo de Adán), ",
+    "answerOptions": [
+      { "answerText": "El vínculo entre Cristo y la Iglesia", "isCorrect": true },
+      { "answerText": "abandonar a Adán y a Eva", "isCorrect": false },
+      { "answerText": "abandonar a José y a María", "isCorrect": false },
+      { "answerText": "unirse a la Iglesia en la resurrección de la carne al fin de los tiempos", "isCorrect": true },      
+      { "answerText": "unirse a la Iglesia en la comunión eucarística", "isCorrect": false }
+    ],
+    "tip": "Gn 2,23-24 `Adán dijo: «¡Esta sí que es hueso de mis huesos y carne de mi carne! Su nombre será “mujer”, porque ha salido del varón». Por eso abandonará el varón a su padre y a su madre, se unirá a su mujer y serán los dos una sola carne.`\n\nMt 19,5 `«¿No habéis leído que el Creador, en el principio, y dijo: «Por eso dejará el hombre a su padre y a su madre, y se unirá a su mujer, y serán los dos una sola carne»? Pues lo que Dios ha unido, que no lo separe el hombre».`\n\nMc 10,8 `Y serán los dos una sola carne. De modo que ya no son dos, sino una sola carne.`\n\nEf 5,31 `Por eso dejará el hombre a su padre y a su madre, y se unirá a su mujer y serán los dos una sola carne.`\n\nEf 5,25-32 `Maridos, amad a vuestras mujeres como Cristo amó a su Iglesia: Él se entregó a sí mismo por ella, para consagrarla, purificándola con el baño del agua y la palabra, y para presentársela gloriosa, sin mancha ni arruga ni nada semejante, sino santa e inmaculada. Así deben también los maridos amar a sus mujeres, como cuerpos suyos que son. Amar a su mujer es amarse a sí mismo. Pues nadie jamás ha odiado su propia carne, sino que le da alimento y calor, como Cristo hace con la Iglesia, porque somos miembros de su cuerpo. Por eso dejará el hombre a su padre y a su madre, y se unirá a su mujer y serán los dos una sola carne. Es este un gran misterio: y yo lo refiero a Cristo y a la Iglesia.`",
+    "reflect": "¿Qué enseñanzas de Jesús y de la Biblia han influido en tu manera de comprender el matrimonio, la monogamia y o el amor conyugal?\n\n¿En tus relaciones estás dispuesto a entregarte por el bien del otro? ¿Sabes escuchar, perdonar, renunciar a algo propio y poner las necesidades del otro en el centro?"
+  }
+    ]
+ }

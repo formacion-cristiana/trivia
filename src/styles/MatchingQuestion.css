@@ -9,6 +9,7 @@
   overflow-y: visible;
   -webkit-overflow-scrolling: touch;
   margin-bottom: 1rem;                /* space before submit button */
+
 }
 
 /* The grid itself */
@@ -18,6 +19,7 @@
   grid-auto-rows: minmax(60px, auto);  /* each row at least 60px */
   min-width: max-content;              /* grow wider than wrapper if needed */
   grid-template-columns: repeat(var(--match-cols), minmax(160px, max-content));
+    background-color: inherit;  
 }
 
 .word {
@@ -38,6 +40,7 @@
   box-sizing: border-box;
   border: 1px solid #ccc;              /* visible cell border */
   min-width: max(max-content,150px);  
+      background-color: white;
 }
 
 /* Header cells */

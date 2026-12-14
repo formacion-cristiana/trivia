@@ -4,19 +4,7 @@
   "date":"",
   "comment":"Cristo Rey, Sacerdote y Profeta",
   "questions": [
-     {
-        "type": "matching",
-                   "image": "images/rey-sacerdote-profeta-logos.jpg", 
-        "questionText": "A partir del segundo relato de la creación (Gn 2-3), unir un ministerio con un personaje, su función ministerial y un ejemplo dónde no realiza su función:",
-          "columns": ["Ministerio","Personaje","Función","Ejemplo"],
-        "correctAnswer": [
-          ["Real", "Hombre (creatura de Dios)", "Administrar la creación de Dios","No impidió que se coma lo prohibido."],
-          ["Sacerdotal", "Hombre esposo de la mujer (Adán)","Hablar con Dios","No pidió ayuda a Dios."],
-          ["Profético","Eva","Expresar ante el mal(igno) la palabra de Dios","No defendió la palabra de Dios."]
-        ],
-        "tip":"Gn 2,15 ``\n\nGn 2,20 ``\n\nGn 3,9 `Yavé Dios llamó al hombre y le dijo: '¿Dónde estás?'"
-    },
-         {
+    {
         "type": "matching",
         "image": "images/rey-sacerdote-profeta-logos.png", 
         "questionText": "Unir los lugares santos (santuarios), los objetos sagrados (sagrarios), los oficios divinos (ministerios) vinculados a la proclamación, protección y oración:",

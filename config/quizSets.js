@@ -5,7 +5,7 @@ export const quizSets = [
     id: "genesis",
     title: "La Historia de la Salvación",
     description: "Génesis, Kenosis, Apocalipsis",
-    quizzes: ["G01","G02","G03","G04","G05"],
+    quizzes: ["G01","G02","G02b","G03","G04","G05","G06","G07"],
     emoji: "✝️",
     whatsappNumber :"393500251975"
   },

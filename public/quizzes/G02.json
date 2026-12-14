@@ -1,145 +1,128 @@
 {
   "id": "G02",
-  "title": "EN EL PRINCIPIO DIOS NOS CREÓ\n\n(Gn 1-2)",
+  "title": "LA TIERRA ERA CAOS\n\n(Gn 1,2)",
   "date": "",
-  "comment": "Los dos relatos de la creación",
+  "comment": "El primer paso de la creación",
   "questions": [
-    {
+        {
+      "type": "matching",
+      "questionText": "Gn 1,1 `En el principio creó Dios el cielo y la tierra.`",
+      "columns": ["Creación inicial", "Mundo (orden)", "Criaturas ejemplares","Cualidad teológica"],
+      "correctAnswer": [
+        ["CIELO", "espiritual", "angeles","acto"],
+        ["TIERRA", "material","hombres","potencial"]
+      ],
+      "tip": "Gn 1,1 muestra la dualidad de la creación. Por un lado menciona al **Cielo**, lo entendemos como un 'lugar' pleno, donde el potencial de cada criatura es alcanzado plenamente. Por otro lado, la **Tierra** y sus criaturas comienzan en un estado de máximo potencial y deben desarrollarse.\n\nSal 115,15 `Benditos seáis del Señor, que hizo el cielo y la tierra. El cielo pertenece al Señor, la tierra se les ha dado a los hombres.`\n\nCol 1,16 `porque en él fueron creadas todas las cosas,tanto en el cielo como en la tierra los seres visibles y los invisibles, Tronos, Dominaciones, Principados y Potestades: todo fue creado por medio de él y para él.`",
+      "reflect": "Jesús enseñaba de las cosas del cielo mediante parábolas:\n\nJn 3,12 `Si os hablo de las cosas de la tierra y no me creéis, ¿cómo creeréis si os hablo de las cosas del cielo?`\n\n* ¿Qué enseñanza de Jesús te ha ayudado a comprender una realidad espiritual?"
+    },
+        {
       "type": "multiple-choice",
-    "questionText": "Gn 1,1 `En el principio creó Dios el cielo y la tierra.`\n\n¿Qué existe entre Dios y la Creación y entre el Cielo y la Tierra?",
+    "questionText": "Gn 1,2 `La tierra era caótica y estaba vacía; la tiniebla cubría la superficie del abismo, mientras el espíritu de Dios se cernía sobre la faz de las aguas.`\n\n¿Cuál es el término de Gn 1,2 que mejor describe lo qué existe entre Dios y la Creación y entre el Cielo y la Tierra?",
     "answerOptions": [
       { "answerText": "Abismo", "isCorrect": true },
       { "answerText": "Agua", "isCorrect": false },
+      { "answerText": "Caos", "isCorrect": false },
+      { "answerText": "Espíritu de Dios", "isCorrect": false },
       { "answerText": "Tiniebla", "isCorrect": false},
       { "answerText": "Vacío", "isCorrect": false }
     ],
-      "tip": "Gn 1,2 `La tierra estaba informe y vacía; la tiniebla cubría la superficie del abismo, mientras el espíritu de Dios se cernía sobre la faz de las aguas.`",
-      "reflect": "Hemos definido el Temor de Dios como el don que Dios nos da para adquirir la conciencia de la diferencia entre el Creadoy y la criatura.\n\n¿Qué experiencia has tenido donde te has sentido 'chiquito'?, e.g. en la escuela frente a un docente o alumnos más grandes; en la familia frente a un padre, hermano o pariente; en la naturaleza frente al cosmos o adversidades metereológicas."
+      "tip": "**Abismo**: distancia enorme (en la que no se ve el horizonte).\n\n**Agua**: fuente de vida.\n\n**Tiniebla**: oscuridad.\n\n**Vacío**: sin nada.\n\nFlp 2,10 `al nombre de Jesús, se doble toda rodilla en el cielo, en la tierra y en los abismos.`",
+      "reflect": "Hemos definido el Temor de Dios como el don que Dios nos da para adquirir la conciencia de la diferencia entre el Creador y la criatura; en la Biblia usan la imagen del gusano:\n\nIs 41:14 `«No temas, gusano de Jacob, pobre oruga de Israel. Yo te socorro»`\n\nSal 22,7 `Yo soy un gusano, no un hombre; la gente me escarnece y el pueblo me desprecia.`\n\nJob 25,6 `¡Cuánto menos el hombre, ese gusano, el hijo del hombre, que es sólo una lombriz!`\n\n* ¿Qué experiencia has tenido donde te has sentido 'chiquito', 'minúsculo', 'impotente'?\n\ne.g. en la escuela frente a un docente o alumnos más grandes; en la familia frente a un padre, hermano o pariente; en la naturaleza frente al cosmos o adversidades metereológicas."
     },
-    {
+        {
+      "type": "multiple-choice",
+    "questionText": "Gn 1,2 `La tierra estaba informe y sin vida; la oscuridad cubría la superficie del abismo.`\n\n¿Cuál es el término de Gn 1,2 que según la Biblia se lo identifica con el mal?",
+    "answerOptions": [
+      { "answerText": "Abismo", "isCorrect": false },
+      { "answerText": "Agua", "isCorrect": false },
+      { "answerText": "Caos", "isCorrect": false },
+      { "answerText": "Espíritu de Dios", "isCorrect": false },
+      { "answerText": "Tiniebla", "isCorrect": true},
+      { "answerText": "Vacío", "isCorrect": false }
+    ],
+      "tip": "Jn 1,5 `La luz brilla en las tinieblas y las tinieblas no la vencieron`\n\nJn 3,19-21 `Este es el juicio: que la luz vino al mundo, y los hombres prefirieron la tiniebla a la luz, porque sus obras eran malas. Pues todo el que obra el mal detesta la luz, y no se acerca a la luz, para no verse acusado por sus obras. En cambio, el que obra la verdad se acerca a la luz, para que se vea que sus obras están hechas según Dios».`",
+      "reflect": "La Biblia utiliza la luz y las tinieblas para expresar también dos maneras de vivir: acercarse a la verdad y a Dios, o esconderse de Él.\n\nJn 8,12 `Jesús les habló de nuevo diciendo: «Yo soy la luz del mundo; el que me sigue no camina en tinieblas, sino que tendrá la luz de la vida».`\n\n* ¿Hay alguna parte de tu vida que prefieres mantener en la oscuridad, sin mirarla con sinceridad?\n\n* ¿Qué significaría dejar que Jesús ilumine esa situación?\n\n* ¿Te resulta más fácil reconocer tus errores o justificarlos y esconderlos?"
+    },
+        {
+      "type": "multiple-choice",
+    "questionText": "Gn 1,2 `La tierra era caos y confusión; la oscuridad cubría la superficie del abismo.`\n\n¿Cuál es el término de Gn 1,2 que mejor se puede asociar a la mentira?",
+    "answerOptions": [
+      { "answerText": "Abismo", "isCorrect": false },
+      { "answerText": "Agua", "isCorrect": false },
+      { "answerText": "Caos", "isCorrect": true },
+      { "answerText": "Espíritu de Dios", "isCorrect": false },
+      { "answerText": "Tiniebla", "isCorrect": false},
+      { "answerText": "Vacío", "isCorrect": false }
+    ],
+      "tip": "La mentira puede crear confusión: altera nuestra percepción de la realidad, nos hace desconfiar y dificulta que comprendamos lo que sucede.\n\n1 Cor 14,33 `Pues Dios no es un Dios de confusión, sino de paz (armonía, orden).`\n\nJn 8,44 `Vosotros sois de vuestro padre el diablo, y queréis cumplir los deseos de vuestro padre. Él era homicida desde el principio, y no se mantuvo en la verdad, porque no hay verdad en él. Cuando dice la mentira, habla de lo suyo, porque es mentiroso y padre de la mentira.`",
+      "reflect": "* ¿Alguna vez una mentira, propia o ajena, generó confusión en tu familia, tus amistades o tu trabajo?\n\nJn 8,31-32 `Si permanecéis en mi palabra, seréis de verdad discípulos míos; conoceréis la verdad, y la verdad os hará libres.`\n\n* ¿Te parece que Jesús te esta invitando a contarle 'la verdad' de tu vida a todos?"
+    },
+        {
       "type": "matching",
       "questionText": "Gn 1,2 `La tierra estaba informe y vacía; la tiniebla cubría la superficie del abismo.`\n\nUnir las distintas traducciones del estado inicial de la Tierra:",
-      "columns": ["Traducción 1", "Traducción 2", "Traducción 3"],
+      "columns": ["Traducción 1", "Traducción 2", "Traducción 3","Ejes mundanos"],
       "correctAnswer": [
-        ["Caos", "confusión", "sin forma"],
-        ["vacía", "desierto", "sin vida"],
-        ["tiniebla", "oscuridad", "sin luz"]
+        ["tiniebla", "oscuridad", "sin luz","maldad"],
+        ["caos", "confusión", "sin forma","mentira"],
+        ["vacío", "desierto", "sin vida","muerte"]
       ],
-      "tip": "Gn 1,2\n\nLBLA `La tierra estaba sin orden y vacía, y las tinieblas cubrían la superficie del abismo.`\n\nNBV `La tierra estaba desordenada y no tenía forma. La oscuridad cubría el profundo abismo`\n\nTLA `La tierra no tenía forma, ni había en ella nada que tuviera vida. Las aguas estaban cubiertas por una gran oscuridad`\n\nBLP `La tierra era una masa caótica y las tinieblas cubrían el abismo`",
-      "reflect": "* ¿Te resulta natural/intuitivo que Dios haya creado primero una tierra con estas características negativas?"
+      "tip": "Distintas traducciones de Gn 1,2:\n\nLBLA `La tierra estaba sin orden y vacía, y las tinieblas cubrían la superficie del abismo.`\n\nNBV `La tierra estaba desordenada y no tenía forma. La oscuridad cubría el profundo abismo`\n\nTLA `La tierra no tenía forma, ni había en ella nada que tuviera vida. Las aguas estaban cubiertas por una gran oscuridad`\n\nBLP `La tierra era una masa caótica y las tinieblas cubrían el abismo`",
+      "reflect": "* ¿Te resulta natural/intuitivo que Dios haya creado primero una tierra con estas características 'negativas'?\n\nDecimos que estas son las condiciones de mayor potencial: semejante a como Dios es acto puro y potencial cero, las condiciones iniciales son de acto 'cero' y potencial enorme.\n\nEn el transcurso de la creación Dios va desarrollando el potencial, disminuyendo el 'nivel' de tiniebla, caos, vacío, oscuridad, confusión y desierto y aumentando el 'nivel' de luz, forma/orden y vida."
+    },
+{
+  "type": "true-false",
+  "questionText": "Dios jamás se mueve por los ejes mundanos de la maldición, la confusión y la muerte.",
+  "correctAnswer": false,
+  "tip": "Con el eje mundano de la confusión nos referimos a la ausencia de transparencia. También al uso de palabras que favorecen el caos mental o no ayudan a aumentar la consciencia de la realidad. Se puede ver como una mentira, aunque no como oposición a la verdad sino como un alejamiento de la verdad.\n\nGn 3,17 `Al hombre le dijo: «Por haber hecho caso a tu mujer y haber comido del árbol del que te prohibí, maldito el suelo por tu culpa: con fatiga sacarás de él alimento todos los días de tu vida».`\n\nGn 11,7-8 `Vamos a bajar y a confundir su lengua, de modo que uno no entienda la lengua del prójimo». El Señor los dispersó de allí por la superficie de toda la tierra y dejaron de construir la ciudad.`\n\nDt 32,39 `Yo doy la muerte y la vida, yo desgarro y yo curo, y no hay quien pueda librarse de mi mano.`\n\nGn 19,24-25 `Entonces el Señor hizo llover sobre Sodoma y Gomorra azufre y fuego que venían del cielo. Y destruyó aquellas ciudades y toda la región, junto con sus habitantes y todo lo que crecía en el suelo.`\n\nEx 12,29 `A medianoche, el Señor hizo morir a todos los primogénitos de Egipto, desde el primogénito del Faraón hasta el primogénito del prisionero que estaba en la cárcel, y a todos los primogénitos del ganado.`\n\nMt 21,18-19 `A la mañana siguiente, mientras volvía a la ciudad, Jesús tuvo hambre. Al ver una higuera junto al camino, se acercó a ella, pero no encontró más que hojas. Entonces le dijo: «Que nunca más brote fruto de ti». Y la higuera se secó de inmediato.`\n\nMt 10,28 `No teman a los que matan el cuerpo, pero no pueden matar el alma. Teman más bien a aquel que puede arrojar el alma y el cuerpo a la Gehena.`\n\nLc 12,51; **Mt 10,34** `«No piensen que he venido a traer la paz sobre la tierra. No vine a traer la paz, sino la espada. Porque he venido a enfrentar al hijo con su padre, a la hija con su madre y a la nuera con su suegra; y así, el hombre tendrá como enemigos a los de su propia casa»`\n\nMt 25,41 `Luego dirá a los que estén a su izquierda: «Aléjense de mí, malditos; vayan al fuego eterno que fue preparado para el demonio y sus ángeles».`\n\nLc 24,18 `«¡Tú eres el único forastero en Jerusalén que ignora lo que pasó en estos días!». «¿Qué cosa?», les preguntó. Ellos respondieron: «Lo referente a Jesús...».`\n\n2 Tes 2,11-12 `Por eso, Dios les envía un poder seductor que les hace creer en la mentira, para que sean condenados todos los que no creyeron en la verdad, sino que se complacieron en la injusticia.`\n\nHch 12,23 `De inmediato, el Ángel del Señor lo hirió, por no haber dado gloria a Dios: Herodes murió comido por los gusanos.`",
+  "reflect": "Sabemos que la maldición, la confusión y la muerte no tienen la última palabra, sino que son transitorias.\n\n* ¿Por qué te parece que Dios puede maldecir, confundir y matar?\n\n* ¿Esto convierte a Dios en malo, mentiroso y asesino?"
+},
+{
+  "type": "true-false",
+  "questionText": "Dios jamás se mueve por los ejes mundanos de la injusticia, la infidelidad y la impiedad.",
+  "correctAnswer": true,
+  "tip": "Dt 32,4 `Él es la Roca, sus obras son perfectas, sus caminos son justos; es un Dios fiel, sin maldad, es justo y recto.`\n\nSal 145,17 `El Señor es justo en todos sus caminos, es bondadoso en todas sus acciones.`\n\nSt 1,13 `Cuando alguien se vea tentado, que no diga: «Es Dios quien me tienta»; pues Dios no es tentado por el mal y él no tienta a nadie.`\n\nEx 34,6-7 `El Señor pasó delante de él y exclamó: «El Señor, el Señor, Dios compasivo y misericordioso, lento para enojarse y rico en amor y fidelidad, que mantiene su amor a lo largo de mil generaciones, que perdona la culpa, la rebeldía y el pecado, pero no los deja impunes».`\n\nSal 103,8-13 `El Señor es bondadoso y compasivo, lento para enojarse y de gran misericordia. No acusa de manera inapelable ni guarda rencor eternamente. No nos trata según nuestros pecados ni nos paga conforme a nuestras culpas. Cuanto se alza el cielo sobre la tierra, así de inmenso es su amor por los que lo temen. Como un padre siente ternura por sus hijos, así siente el Señor ternura por sus fieles.`\n\nMt 5,45 `Así serán hijos del Padre que está en el cielo, porque él hace salir el sol sobre malos y buenos y hace caer la lluvia sobre justos e injustos.`\n\nMt 9,36 `Al ver a la multitud, tuvo compasión, porque estaban fatigados y abatidos, como ovejas que no tienen pastor.`\n\nLc 6,36 `Sean misericordiosos, como el Padre de ustedes es misericordioso.`\n\nLc 15,20 `Cuando todavía estaba lejos, su padre lo vio y se conmovió profundamente; corrió a su encuentro, lo abrazó y lo besó.`\n\nJn 3,16-17 `Sí, Dios amó tanto al mundo, que entregó a su Hijo único para que todo el que cree en él no muera, sino que tenga Vida eterna. Porque Dios no envió a su Hijo para juzgar al mundo, sino para que el mundo se salve por él.`\n\n2 Tim 2,13 `Si somos infieles, él permanece fiel, porque no puede negarse a sí mismo.`\n\nEf 2,4-5 `Pero Dios, que es rico en misericordia, por el gran amor con que nos amó, precisamente cuando estábamos muertos por nuestros pecados, nos hizo revivir con Cristo.`",
+  "reflect": "* ¿Te resulta fácil confiar en que Dios es justo y fiel incluso cuando no comprendes lo que sucede?"
+},
+    {
+      "type": "matching",
+      "questionText": "Gn 1,2 `La tierra estaba informe y sin vida; la tiniebla cubría la superficie del abismo.`\n\nUnir los distintos estados iniciales de la Tierra con un lugar característico, una acción de Jesús en cada lugar y un envio de Jesús a sus discípulos asociados a los términos anteriores.",
+      "columns": ["Gn 1,2", "Lugar", "Jesús en el lugar","Jesús envía"],
+      "correctAnswer": [
+        ["tiniebla", "noche", "fue al monte a orar", "son la luz del mundo"],
+        ["caos", "mar", "Increpó al viento","los haré pescadores"],
+        ["sin vida", "desierto", "Ayunó 40 días","vayan y bauticen"]
+      ],
+      "tip": "Recordar que **bautizar** es dar vida en el espíritu; **pescar** es recuperar al que estaba engañado por el demonio e **iluminar** es llevar el amor de Dios en donde haya odio (o desamor).\n\nLc 6,12-13 `Por aquellos días, Jesús salió al monte a orar y pasó la noche orando a Dios. Cuando se hizo de día, llamó a sus discípulos, escogió de entre ellos a doce, a los que también nombró apóstoles.`\n\nMt 8,23-27 `En aquel tiempo, Jesús subió a una barca junto con sus discípulos. De pronto se levantó en el mar una tempestad tan fuerte, que las olas cubrían la barca; pero él estaba dormido. Los discípulos lo despertaron, diciéndole: «Señor, ¡sálvanos, que perecemos!». Él les respondió: «¿Por qué tienen miedo, hombres de poca fe?». Entonces se levantó, dio una orden terminante a los vientos y al mar, y sobrevino una gran calma. Y aquellos hombres, maravillados, decían: «¿Quién es éste, a quien hasta los vientos y el mar obedecen?».`\n\nMc 1,12-13 `El Espíritu lo empujó al desierto. Se quedó en el desierto cuarenta días, siendo tentado por Satanás; vivía con las fieras y los ángeles lo servían.`\n\nMt 5,14 `Vosotros sois la luz del mundo. No se puede ocultar una ciudad puesta en lo alto de un monte.`\n\nMt 4,19 `Les dijo: «Venid en pos de mí y os haré pescadores de hombres».`\n\nMt 28,19 `Id, pues, y haced discípulos a todos los pueblos, bautizándolos en el nombre del Padre y del Hijo y del Espíritu Santo.`",
+      "reflect": "Jesús no evita la noche, el mar agitado ni el desierto: entra en esos lugares y allí ora, vence el miedo y enfrenta la tentación.\n\n* ¿Cuál de esos tres lugares representa mejor una situación que estás atravesando hoy o que te haya marcado en el pasado: la noche en soledad con miedo, el mar caótico sin rumbo o el desierto espiritual donde te sentis alejado de Dios?\n\n* ¿A quién podrías llevar luz, acompañamiento o esperanza en una situación semejante?"
     },
     {
       "type": "matching",
-      "questionText": "Unir el objeto de la creación con su día, su nuevo nombre y el símbolo característico:\n\n",
-      "columns": ["Día", "Creación", "Nombre", "símbolo"],
+      "questionText": "Gn 1,2 `La tierra estaba informe y sin vida; la tiniebla cubría la superficie del abismo.`\n\nUnir los distintos lugares característicos de Gn 1,2 con su opuesto y con la acción contrastante asociada a Dios (la Palabra).",
+      "columns": ["Gn 1,2", "Lugar opuesto", "La Palabra"],
       "correctAnswer": [
-        ["1", "la Luz", "Día", "victoria sobre las tinieblas"],
-        ["2", "el Firmamento", "Cielo", "lugar de descanso"],
-        ["3", "lo Seco", "Tierra", "lugar de posible fertilidad"]
+        ["noche", "día","ilumina"],
+        ["mar", "roca", "da firmeza"],
+        ["desierto", "suelo fertil", "da vida"]
       ],
-      "tip": "Gn 1,3-10 `Dijo Dios: «Exista la luz». Y la luz existió. Vio Dios que la luz era buena. Y separó Dios la luz de la tiniebla. Llamó Dios a la luz «día» y a la tiniebla llamó «noche». Pasó una tarde, pasó una mañana: el día primero. Y dijo Dios: «Exista un firmamento entre las aguas, que separe aguas de aguas». E hizo Dios el firmamento y separó las aguas de debajo del firmamento de las aguas de encima del firmamento. Y así fue. Llamó Dios al firmamento «cielo». Pasó una tarde, pasó una mañana: el día segundo. Dijo Dios: «Júntense las aguas de debajo del cielo en un solo sitio, y que aparezca lo seco». Y así fue. Llamó Dios a lo seco «tierra», y a la masa de las aguas llamó «mar». Y vio Dios que era bueno.`",
-      "reflect": "* ¿Sabías que día significa luz? e.g. de ahi la palabra irradiar (rayos de luz).\n\nSolemos pensar que la tierra es nuestro firmamento. El libro del Génesis nos enseña que el verdadero firmamento es el Cielo, i.e. tarde o temprano, la tierra temblará, en cambio el Cielo????? (la palabra de Dios no pasará, no temblará)"
+      "tip": "Jn 1,5 `En (la Palabra) estaba la vida y la vida era la luz de los hombres.`\n\nJn 1,9 `La Palabra era la luz verdadera que, al venir a este mundo, ilumina a todo hombre.`\n\nSal 18,3 `El Señor es mi roca, mi alcázar, mi libertador.`\n\nMt 7,24-25 `El que escucha estas palabras mías y las pone en práctica se parece a aquel hombre prudente que edificó su casa sobre roca. Cayó la lluvia, se desbordaron los ríos, soplaron los vientos y descargaron contra la casa; pero no se hundió, porque estaba cimentada sobre roca.`\n\nIs 55,10-11 `Como bajan la lluvia y la nieve desde el cielo, y no vuelven allá sino después de empapar la tierra, de fecundarla y hacerla germinar, para que dé semilla al sembrador y pan al que come, así será mi palabra que sale de mi boca: no volverá a mí vacía, sino que cumplirá mi deseo y llevará a cabo mi encargo.`",
+      "reflect": "* ¿Qué palabra de Dios te ha dado luz en un momento de oscuridad?\n\n* ¿Qué terreno de tu vida necesita volver a ser fecundo?"
     },
-    {
-      "type": "matching",
-      "questionText": "Unir los objetos de la creación con su día, su elemento y el símbolo característicos:\n\n",
-      "columns": ["Día", "Creación", "Elemento", "Símbolo"],
-      "correctAnswer": [
-        ["4", "Astros & Estrellas", "Luz", "Santos & Ángeles"],
-        ["5", "Aves & Cetáceos", "Aire & Agua", "Ángeles & Demonios"],
-        ["6", "Reptiles & Hombre", "Tierra", "siervo & señor"]
-      ],
-      "tip": "Gn 1,14-27 `Dijo Dios: «Existan lumbreras en el firmamento del cielo, para separar el día de la noche, para señalar las fiestas, los días y los años,  sirvan de lumbreras en el firmamento del cielo, para iluminar sobre la tierra». Y así fue. E hizo Dios dos lumbreras grandes: la lumbrera mayor para regir el día, la lumbrera menor para regir la noche; y las estrellas. Dios las puso en el firmamento del cielo para iluminar la tierra, para regir el día y la noche y para separar la luz de la tiniebla. Y vio Dios que era bueno. Pasó una tarde, pasó una mañana: el día cuarto. Dijo Dios: «Bullan las aguas de seres vivientes, y vuelen los pájaros sobre la tierra frente al firmamento del cielo». Y creó Dios los grandes cetáceos y los seres vivientes que se deslizan y que las aguas fueron produciendo según sus especies, y las aves aladas según sus especies. Y vio Dios que era bueno. Luego los bendijo Dios, diciendo: «Sed fecundos y multiplicaos, llenad las aguas del mar; y que las aves se multipliquen en la tierra». Pasó una tarde, pasó una mañana: el día quinto. Dijo Dios: «Produzca la tierra seres vivientes según sus especies: ganados, reptiles y fieras según sus especies». Y así fue. E hizo Dios las fieras según sus especies, los ganados según sus especies y los reptiles según sus especies. Y vio Dios que era bueno. Dijo Dios: «Hagamos al hombre a nuestra imagen y semejanza; que domine los peces del mar, las aves del cielo, los ganados y los reptiles de la tierra». Y creó Dios al hombre a su imagen, a imagen de Dios lo creó, varón y mujer los creó.`Ap 1,20 20 En cuanto al misterio de las siete estrellas que has visto en mi derecha, y los siete candelabros de oro, las siete estrellas son los ángeles de las siete iglesias; y los siete candelabros que has visto son las siete iglesias»",
-      "reflect": "Dios no solamente crea espacios, sino que los llena de vida. ¿Qué estás haciendo con los espacios que Dios te ha dado: tu familia, tu trabajo, tus amistades y tu tiempo? ¿Los estás llenando de vida?"
-    },
-    {
-      "type": "matching",
-      "questionText": "Unir los objetos de la creación distinguidos entre contenedores y contenidos, cada uno con su día y el tipo de espacio característicos:\n\n",
-      "columns": ["Día", "Contenedores", "Día","Contenidos", "Espacio"],
-      "correctAnswer": [
-        ["1", "Día & Noche","4", "Sol & Luna", "Temporal"],
-        ["2", "'Aguas' arriba & abajo","5", "Cetáceos & Aves", "Vertical"],
-        ["3", "Tierra & Mar", "6", "Reptiles & Hombre", "Horizontal"]
-      ],
-      "tip": "Gn 1,5-10 `Llamó Dios a la luz «día» y a la tiniebla llamó «noche». Pasó una tarde, pasó una mañana: el día primero. Y dijo Dios: «Exista un firmamento entre las aguas, que separe aguas de aguas». E hizo Dios el firmamento y separó las aguas de debajo del firmamento de las aguas de encima del firmamento. Y así fue. Llamó Dios al firmamento «cielo». Pasó una tarde, pasó una mañana: el día segundo. Dijo Dios: «Júntense las aguas de debajo del cielo en un solo sitio, y que aparezca lo seco». Y así fue. Llamó Dios a lo seco «tierra», y a la masa de las aguas llamó «mar». Y vio Dios que era bueno.`\n\nGn 1,16-27 `E hizo Dios dos lumbreras grandes: la lumbrera mayor para regir el día, la lumbrera menor para regir la noche; y las estrellas. Dios las puso en el firmamento del cielo para iluminar la tierra, para regir el día y la noche y para separar la luz de la tiniebla. Y vio Dios que era bueno. Pasó una tarde, pasó una mañana: el día cuarto. Dijo Dios: «Bullan las aguas de seres vivientes, y vuelen los pájaros sobre la tierra frente al firmamento del cielo». Y creó Dios los grandes cetáceos y los seres vivientes que se deslizan y que las aguas fueron produciendo según sus especies, y las aves aladas según sus especies.* Pasó una tarde, pasó una mañana: el día quinto. Dijo Dios: «Produzca la tierra seres vivientes según sus especies: ganados, reptiles y fieras según sus especies». Y así fue.* Dijo Dios: «Hagamos al hombre a nuestra imagen y semejanza; que domine los peces del mar, las aves del cielo, los ganados y los reptiles de la tierra». Y creó Dios al hombre a su imagen, a imagen de Dios lo creó, varón y mujer los creó.`",
-      "reflect": ""
-    },
-    {
-      "type": "true-false",
-      "questionText": "En el primero y segundo relato de la creación primero se crea el universo y su contenido y por último se crea el ser Humano.",
-      "correctAnswer": false,
-      "tip": "Gn 1,26-27 `Dijo Dios: «Hagamos al hombre a nuestra imagen y semejanza; que domine los peces del mar, las aves del cielo, los ganados y los reptiles de la tierra». Y creó Dios al hombre a su imagen, a imagen de Dios lo creó, varón y mujer los creó.`\n\nGn 2,7 `Entonces el Señor Dios modeló al hombre del polvo del suelo e insufló en su nariz aliento de vida; y el hombre se convirtió en ser vivo. Luego el Señor Dios plantó un jardín en Edén ...`",
-      "reflect": "¿Te consideras una parte más del universo o reconoces que tienes una dignidad y una vocación particulares? ¿Qué diferencia hay entre sentirte fruto del azar y reconocerte querido por Dios?"
-    },
-    {
-      "type": "true-false",
-      "questionText": "En el primero y segundo relato de la creación el varón y la mujer se crean simultáneamente.",
-      "correctAnswer": false,
-      "tip": "Gn 1,27 `Y creó Dios al hombre a su imagen, a imagen de Dios lo creó, varón y mujer los creó.`\n\nGn 2,21-22 `Entonces el Señor Dios hizo caer un letargo sobre el hombre, que se durmió; le sacó una costilla, y le cerró el sitio con carne. Y el Señor Dios formó, de la costilla que había sacado del hombre, una mujer, y se la presentó al hombre.`",
-      "reflect": "¿Reconoces en el otro una dignidad igual a la tuya? ¿Tus relaciones se basan en el respeto, la igualdad y la entrega, o en la superioridad y el dominio?"
-    },
-    {
-      "type": "matching",
-      "questionText": "Unir los días de la semana con sus nombres, acontecimientos y significados:\n\n",
-      "columns": ["Día de la semana", "Nombre", "Día de ...", "Significado"],
-      "comment": "Amar - Don - Entrega - Conciencia - Memoria",
-        "correctAnswer": [
-          ["1er", "Sunday", "la luz/ el sol","cronos"],
-          ["7mo judío","Shabat", "descanso","consagración"],
-          ["7mo cristiano","Sábado", "María","espera & adelanto de la gracia"],          
-          ["8vo","Domingo", "el Señor","resurrección"]         
-        ],
-      "tip": "Gn 1,3-10 `Dijo Dios: «Exista la luz». Y la luz existió. Vio Dios que la luz era buena. Y separó Dios la luz de la tiniebla. Llamó Dios a la luz «día» y a la tiniebla llamó «noche». Pasó una tarde, pasó una mañana: el día primero.`\n\nGn 2,2-3 `Y habiendo concluido el día séptimo la obra que había hecho, descansó el día séptimo de toda la obra que había hecho. Y bendijo Dios el día séptimo y lo santificó, porque en él descansó de toda la obra que Dios había hecho cuando creó.`\n\nJn 2,1 `A los tres días (el séptimo) había una boda en Caná de Galilea.* Faltó el vino, y la madre de Jesús le dice: «No tienen vino». Jesús le dice: «Mujer, ¿qué tengo yo que ver contigo? Todavía no ha llegado mi hora». Su madre dice a los sirvientes: «Haced lo que él os diga».*  Este fue el primero de los signos que Jesús realizó en Caná de Galilea; así manifestó su gloria y sus discípulos creyeron en él.`\n\nAp 1,10 `El día del Señor fui arrebatado en espíritu y escuché detrás de mí una voz potente como de trompeta.`\n\n ¿Sabías que Dominus significa señor, amo o dueño en latín?",
-      "reflect": "¿Qué lugar ocupa Dios en tu semana? ¿Sabes detenerte, agradecer y descansar en Él? ¿Vives el domingo solamente como un día libre o como una oportunidad para renovar tu relación con Cristo resucitado?"
-    },
-    {
-      "type": "multiple-choice",
-      "questionText": "Gn 1,26-27\n\n«Hagamos al hombre a nuestra imagen y semejanza».\n\n¿Qué significa fundamentalmente que el ser humano haya sido creado a imagen de Dios?",
-      "answerOptions": [
-        { "answerText": "Que tiene una dignidad única y está llamado a vivir en relación con Dios y con los demás.", "isCorrect": true },
-        { "answerText": "Que tiene el mismo poder y la misma naturaleza que Dios.", "isCorrect": false },
-        { "answerText": "Que solamente los creyentes tienen una dignidad especial.", "isCorrect": false },
-        { "answerText": "Que puede disponer de la creación sin ninguna responsabilidad.", "isCorrect": false }
-      ],
-      "tip": "Gn 1,26-27 `Dijo Dios: «Hagamos al hombre a nuestra imagen y semejanza; que domine los peces del mar, las aves del cielo, los ganados y los reptiles de la tierra». Y creó Dios al hombre a su imagen, a imagen de Dios lo creó, varón y mujer los creó.`\n\nGn 5,1 `El día en que Dios creó al hombre, a imagen de Dios lo hizo. 2 Los creó varón y mujer, los bendijo y les puso el nombre de «Adán» el día en que los creó.`\n\nGn 9,6 `Quien derrame la sangre de un hombre, por otro hombre será su sangre derramada; porque a imagen de Dios hizo él al hombre.`",
-      "reflect": "¿Te miras a ti mismo como alguien creado y amado por Dios? ¿Tratas a los demás reconociendo esa misma dignidad, incluso cuando piensan, actúan o viven de manera diferente?"
-    },
-    {
-      "type": "multiple-choice",
-      "questionText": "Gn 2,15\n\nDios coloca al hombre en el jardín del Edén para que lo cultive y lo cuide.\n\n¿Qué nos enseña esta misión sobre nuestra relación con la creación?",
-      "answerOptions": [
-        { "answerText": "Que somos responsables de cuidar y desarrollar lo que Dios nos ha confiado.", "isCorrect": true },
-        { "answerText": "Que podemos explotar la naturaleza sin límites.", "isCorrect": false },
-        { "answerText": "Que el trabajo es un castigo que apareció después del pecado.", "isCorrect": false },
-        { "answerText": "Que la creación pertenece exclusivamente al ser humano.", "isCorrect": false }
-      ],
-      "tip": "Gn 2,15 `El Señor Dios tomó al hombre y lo colocó en el jardín de Edén, para que lo guardara y lo cultivara.`",
-      "reflect": "¿Qué te ha confiado Dios para cuidar y hacer crecer? ¿Tu familia, tus talentos, tu trabajo, tus amistades? ¿Estás cultivando esos dones o los estás dejando abandonados?"
-    },
-    {
-      "type": "multiple-choice",
-      "questionText": "Gn 2,18.21-24\n\n«No es bueno que el hombre esté solo».\n\n¿Qué revela la creación de la mujer y el encuentro entre el hombre y la mujer?",
-      "answerOptions": [
-        { "answerText": "Que el ser humano está llamado a la comunión y a la entrega recíproca.", "isCorrect": true },
-        { "answerText": "Que el ser humano puede alcanzar su plenitud sin relacionarse con los demás.", "isCorrect": false },
-        { "answerText": "Que la mujer es una creación inferior al hombre.", "isCorrect": false },
-        { "answerText": "Que las relaciones humanas existen solamente para satisfacer necesidades individuales.", "isCorrect": false }
-      ],
-      "tip": "Gn 2,18 `El Señor Dios se dijo: «No es bueno que el hombre esté solo; voy a hacerle alguien como él, que le ayude».`\n\nGn 2,24 `Por eso abandonará el varón a su padre y a su madre, se unirá a su mujer y serán los dos una sola carne.`",
-      "reflect": ""
-    },
-  {
-    "type": "multiple-choice",
-    "questionText": "Gn 2,24 `Abandonará el varón a su padre y a su madre, se unirá a su mujer y serán los dos una sola carne.`Si Jesús es el Hijo de 'Hombre' (Hijo de Adán), ",
-    "answerOptions": [
-      { "answerText": "El vínculo entre Cristo y la Iglesia", "isCorrect": true },
-      { "answerText": "abandonar a Adán y a Eva", "isCorrect": false },
-      { "answerText": "abandonar a José y a María", "isCorrect": false },
-      { "answerText": "unirse a la Iglesia en la resurrección de la carne al fin de los tiempos", "isCorrect": true },      
-      { "answerText": "unirse a la Iglesia en la comunión eucarística", "isCorrect": false }
-    ],
-    "tip": "Gn 2,23-24 `Adán dijo: «¡Esta sí que es hueso de mis huesos y carne de mi carne! Su nombre será “mujer”, porque ha salido del varón». Por eso abandonará el varón a su padre y a su madre, se unirá a su mujer y serán los dos una sola carne.`\n\nMt 19,5 `«¿No habéis leído que el Creador, en el principio, y dijo: «Por eso dejará el hombre a su padre y a su madre, y se unirá a su mujer, y serán los dos una sola carne»? Pues lo que Dios ha unido, que no lo separe el hombre».`\n\nMc 10,8 `Y serán los dos una sola carne. De modo que ya no son dos, sino una sola carne.`\n\nEf 5,31 `Por eso dejará el hombre a su padre y a su madre, y se unirá a su mujer y serán los dos una sola carne.`\n\nEf 5,25-32 `Maridos, amad a vuestras mujeres como Cristo amó a su Iglesia: Él se entregó a sí mismo por ella, para consagrarla, purificándola con el baño del agua y la palabra, y para presentársela gloriosa, sin mancha ni arruga ni nada semejante, sino santa e inmaculada. Así deben también los maridos amar a sus mujeres, como cuerpos suyos que son. Amar a su mujer es amarse a sí mismo. Pues nadie jamás ha odiado su propia carne, sino que le da alimento y calor, como Cristo hace con la Iglesia, porque somos miembros de su cuerpo. Por eso dejará el hombre a su padre y a su madre, y se unirá a su mujer y serán los dos una sola carne. Es este un gran misterio: y yo lo refiero a Cristo y a la Iglesia.`",
-    "reflect": "¿Qué enseñanzas de Jesús y de la Biblia han influido en tu manera de comprender el matrimonio, la monogamia y o el amor conyugal?\n\n¿En tus relaciones estás dispuesto a entregarte por el bien del otro? ¿Sabes escuchar, perdonar, renunciar a algo propio y poner las necesidades del otro en el centro?"
-  }
+{
+  "type": "matching",
+  "questionText": "Gn 1,2 `La tierra era caótica y estaba sin vida, la oscuridad cubría el abismo.`\n\nSi la Tierra (Humus) es semejante a nuestra humanidad, en Génesis 1,2 podemos reconocer imágenes que describen nuestra alma, mente y corazón.\n\nRelacionar cada imagen del estado inicial de la tierra con una situación humana. A cada caso asignarle un Don y un Fruto del Espíritu que muestran el caracter opuesto al que estamos llamados.",
+  "columns": [
+    "Génesis 1,2",
+    "Humanidad",
+    "Don",
+    "Fruto"
+  ],
+  "correctAnswer": [
+    ["Tinieblas", "Maldad", "Piedad","Bondad"],
+    ["Desorden", "Confusión", "Sabiduría","Continencia"],
+    ["Desierto", "Aridez", "Fortaleza","Magnanimidad"]
+  ],
+  "tip": "💪 La **FORTALEZA** permite superar dificultades de la vida, ya sea perseverando (longanimidad) o desarrollando un potencial (magnanimidad) incluso en condiciones adversas. Es como la fuerza de un arbol que crece en la ladera rocosa de la montaña.\n\n💗 La **PIEDAD** suele asociarse al gesto de misericordia o perdón. No hay maldad en un corazón piadoso. Como don del Espíritu de Dios también incluye el sentimiento de amor filial, que cuando se orienta a Dios padre genera una devoción y fervor que enciende el corazón y desborda en alabanza, gloria y honor a Dios.\n\n🦉 La **SABIDURÍA** de Dios permite degustar la presencia, sapiencia y potencia de Dios en el mundo, i.e. reconocer a Dios, su voluntad y su acción en el mundo.\n\nLa **CONTINENCIA** puede entenderse como la capacidad de ordenar los deseos y apetitos del alma para redirigirlos del mundo a Dios.\n\nLa **MAGNANIMIDAD** puede entenderse como la capacidad de aspirar a obras grandiosas que glorifiquen a Dios.",
+  "reflect": "2 Cor 4,6 `Pues el Dios que dijo: «Brille la luz del seno de las tinieblas» ha brillado en nuestros corazones, para que resplandezca el conocimiento de la gloria de Dios reflejada en el rostro de Cristo.`\n\n* ¿Te resulta intuitivo considerar la analogía entre la Tierra y nuestra Humanidad?\n\n* ¿Cuál de estas situaciones reconocés más en tu humanidad? ¿Confusión, maldad o aridez?\n\n* ¿Qué don necesitás pedirle a Dios?"
+}
   ]
 }
