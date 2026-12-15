@@ -4,7 +4,8 @@ import "../../styles/MatchingQuestion.css";
 import { prepareMatchingQuestion } from "../../utils/prepareMatchingQuestion";
 import SmartTable from "../SmartTable"; // import SmartTable
 
-const COLORS = ["lightblue", "#fee9be", "#CBC3E3", "#9CAF88", "#FED8B1", "#9bcdff"];
+//const COLORS = ["lightblue", "#fee9be", "#CBC3E3", "#9CAF88", "#FED8B1", "#9bcdff"];
+const COLORS = ["lightblue", "#fee9be", "#CBC3E3", "#FFBFBF", "#EFFFE1", "#9bcdff"];
 
 function MatchingQuestion({ question, onSubmit }) {
   const [columns, setColumns] = useState([]);

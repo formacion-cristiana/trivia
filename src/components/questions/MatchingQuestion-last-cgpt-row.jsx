@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import "../../styles/MatchingQuestion.css";
 import { shuffleArray } from "../../utils/shuffleArray";
 
-const COLORS = ["lightblue", "#fee9be", "#CBC3E3", "#9CAF88", "#FED8B1", "#9bcdff"];
+const COLORS = ["lightblue", "#fee9be", "#CBC3E3", "#DA910F", "#EFFFE1", "#9bcdff"];
 
 function MatchingQuestion({ question, onSubmit }) {
   const [columns, setColumns] = useState([]);

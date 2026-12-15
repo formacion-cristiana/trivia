@@ -48,7 +48,8 @@
          "reflect":""
   },
   {
-    "type": "multiple-choice",          "image": "images/bienaventuranzas.jpg", 
+    "type": "multiple-choice",          
+    "image": "images/bienaventuranzas.jpg", 
     "questionText": "¿Cuál necesidad es satisfecha en las siguientes bienaventuranzas?\n\nMt 5,5 `Dichosos los afligidos, porque serán consolados.`\n\nMt 5,6 `Dichosos los que tienen hambre y sed de justicia, porque serán saciados.`\n\nMt 5,8 `Dichosos los que tienen el corazón puro, porque verán a Dios.`",
     "answerOptions": [
       { "answerText": "PODER", "isCorrect": false },
