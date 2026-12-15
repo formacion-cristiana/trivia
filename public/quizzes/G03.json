@@ -124,11 +124,11 @@
         },
         {
           "answerText": "los Ángeles",
-          "isCorrect": true
+          "isCorrect": false
         }
       ],
-      "tip": "Gn 2,19-22 `Entonces el Señor Dios modeló de la tierra todas las bestias del campo y todos los pájaros del cielo, y se los presentó a Adán, para ver qué nombre les ponía. Y cada ser vivo llevaría el nombre que Adán le pusiera. Así Adán puso nombre a todos los ganados, a los pájaros del cielo y a las bestias del campo; pero no encontró ninguno como él, que le ayudase. Entonces el Señor Dios hizo caer un letargo sobre Adán, que se durmió; le sacó una costilla, y le cerró el sitio con carne. Y el Señor Dios formó, de la costilla que había sacado de Adán, una mujer, y se la presentó a Adán. `",
-      "reflect": "¿Sabías que, en el segundo relato, antes de crear a la mujer Dios presenta los animales al hombre y este les da nombre? En el mundo bíblico, poner nombre no es un detalle decorativo: expresa la capacidad humana de reconocer y distinguir a los seres."
+      "tip": "Gn 2,19-22 `Entonces el Señor Dios modeló de la tierra todas las bestias del campo y todos los pájaros del cielo, y se los presentó a Adán, para ver qué nombre les ponía. Y cada ser vivo llevaría el nombre que Adán le pusiera. Así Adán puso nombre a todos los ganados, a los pájaros del cielo y a las bestias del campo; pero no encontró ninguno como él, que le ayudase. Entonces el Señor Dios hizo caer un letargo sobre Adán, que se durmió; le sacó una costilla, y le cerró el sitio con carne. Y el Señor Dios formó, de la costilla que había sacado de Adán, una mujer, y se la presentó a Adán.`",
+      "reflect": "Gn 2,21 `Adán puso nombre a todos los ganados, a los pájaros del cielo y a las bestias del campo; pero no encontró ninguno como él`\n\nEn el mundo bíblico, poner nombre no es un detalle decorativo: expresa la capacidad humana de crear símbolos: una palabra que evoque todo el contenido de un ser."
     },
         {
       "type": "multiple-choice",

@@ -28,7 +28,7 @@
     ],
         "_comment": "",
         "tip":"Emanuel traducido significa `Dios con nosotros`, por lo que el profeta habla sobre un niño que portará algo divino. En este caso, entendemos que habla sobre un rey, pués los reyes de Dios portan sangre divina.",
-         "reflect":"¿Te considerás alguien con sangre divina?"
+         "reflect":"* ¿Te considerás alguien con sangre divina?"
   },
   {
     "type": "multiple-choice",
@@ -41,7 +41,7 @@
     ],
         "_comment": "",
         "tip":"El profeta habla sobre un Jefe/Pastor, i.e. alguién que será el responsable de guiar los pasos del pueblo de Dios (al igual que un pastor con sus ovejas).",
-         "reflect":"¿Sos responsable de guiar los pasos de un grupo de personas?\n\n¿Te ha pesado esa responsabilidad?"
+         "reflect":"* ¿Sos responsable de guiar los pasos de un grupo de personas?\n\n* ¿Te ha pesado esa responsabilidad?"
   },
   {
     "type": "multiple-choice",
@@ -54,7 +54,7 @@
     ],
         "_comment": "",
         "tip":"",
-         "reflect":"¿Has tenido que escapar de un lugar 'tuyo/propio'? ¿Te pareció injusto?\n\n¿Te resulta normal pensar que Dios encarnado tenga que estar escapando en lugar de enfrentar a quienes lo persiguen?"
+         "reflect":"* ¿Has tenido que escapar de un lugar 'tuyo/propio'? ¿Te pareció injusto?\n\n* ¿Te resulta normal pensar que Dios encarnado tenga que estar escapando en lugar de enfrentar a quienes lo persiguen?"
   },
   {
     "type": "multiple-choice",
@@ -67,7 +67,7 @@
     ],
         "_comment": "",
         "tip":"(Jer 31,15) Raquel, esposa predilecta de Jacob, madre de José y Benjamín, ya fallecida llora el destierro de sus hijos y nietos. Por más que no busca consuelo, en los versículos siguientes Dios se lo da.\n\nPodés leer la catequesis del papa Francisco sobre esta profecía: [link](https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2017/01/04/raquel.html)",
-         "reflect":"¿Has sufrido un duelo en donde no hay palabras, solo lágrimas? Si vuelve a suceder, ejercé tu ministerio sacerdotal presentándole tu corazón a Dios."
+         "reflect":"* ¿Has sufrido un duelo en donde no hay palabras, solo lágrimas? Si vuelve a suceder, ejercé tu ministerio sacerdotal presentándole tu corazón a Dios."
   },
   {
     "type": "multiple-choice",
@@ -80,7 +80,7 @@
     ],
         "_comment": "",
         "tip":"Nazareth era un pueblo sin importancia, en contraste con una ciudad como Jerusalem. Esto se aclara en el evangelio de Juan 1,45-46: `Felipe encontró a Natanael y le dijo: 'Hemos encontrado a aquel de quien se habla en la Ley de Moisés y en los Profetas. Es Jesús, el hijo de José de Nazaret'. Natanael le preguntó: '¿Acaso puede salir algo bueno de Nazaret?'.",
-         "reflect":"¿Has sido prejuicioso con alguien que luego resultó traerte una palabra importante/útil/iluminadora?"
+         "reflect":"* ¿Has sido prejuicioso con alguien que luego resultó traerte una palabra importante/útil/iluminadora?"
   },
   {
     "type": "multiple-choice",
@@ -93,7 +93,7 @@
     ],
         "_comment": "",
         "tip":"Una voz sola, en medio de 'la nada' (sin caravanas que lo destaquen ni historia que lo adorne) grita la palabra de Dios.",
-         "reflect":"¿Has tenido que hablar sobre un tema en soledad?, i.e. defender/presentar una postura en contra/en medio de un grupo que presenta cierto rechazo a tus palabras"
+         "reflect":"* ¿Has tenido que hablar sobre un tema en soledad?, i.e. defender/presentar una postura en contra/en medio de un grupo que presenta cierto rechazo a tus palabras"
   },
   {
     "type": "multiple-choice",
@@ -106,7 +106,7 @@
     ],
         "_comment": "",
         "tip":"",
-         "reflect":"¿Tenés algún hijo/alumno/pariente predilecto?\n\n---\n\n¿Te podés imaginar que Dios te dice estas palabras cuando tomás el sacramento de la Confirmación?\n\n¿Que te genera?"
+         "reflect":"* ¿Tenés algún hijo/alumno/pariente predilecto?\n\n---\n\n* ¿Te podés imaginar que Dios te dice estas palabras cuando tomás el sacramento de la Confirmación?\n\n¿Que te genera?"
   },
   {
     "type": "multiple-choice",
@@ -119,7 +119,7 @@
     ],
         "_comment": "",
         "tip":"La Palabra de Dios trae tantas cosas a nuestra vida: sentido, moral, ánimo, motivación. Todo Hombre espiritual, conciente o no, tiene necesidad de escuchar La Palabra de Dios.",
-         "reflect":"¿Que palabra de Dios te a tocado medularmente?\n\nPodés escribir un versículo de la Biblia y pegarlo/colgarlo en algún lado de tu casa."
+         "reflect":"* ¿Que palabra de Dios te a tocado medularmente?\n\nPodés escribir un versículo de la Biblia y pegarlo/colgarlo en algún lado de tu casa."
   },
   {
     "type": "multiple-choice",
@@ -132,7 +132,7 @@
     ],
         "_comment": "",
         "tip":"¿Sabías que el 29 de septiembre la Iglesia celebra los ángeles custodios?",
-         "reflect":"¿Te sentís protegido por Dios?\n\n¿Tenés alguna experiencia donde te salvaste 'por casualidad'?"
+         "reflect":"* ¿Te sentís protegido por Dios?\n\n* ¿Tenés alguna experiencia donde te salvaste 'por casualidad'?"
   },
   {
     "type": "multiple-choice",
@@ -145,7 +145,7 @@
     ],
         "_comment": "",
         "tip":"¿Sabías que tenemos un Dios celoso?, quiere que rindamos culto solo a El. A través de El podrémos amar a los demás como Dios nos ama.\n\nLc 14,25 `Cualquiera que venga a mí y no me ame más que a su padre y a su madre, a su mujer y a sus hijo, no puede ser mi discípulo.`",
-         "reflect":"¿Te has enamorado? esa sensación donde ves todo lo bueno de una persona y sentís una fuerte atracción"
+         "reflect":"* ¿Te has enamorado? esa sensación donde ves todo lo bueno de una persona y sentís una fuerte atracción"
   }
   ]
 }
