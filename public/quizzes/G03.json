@@ -4,7 +4,6 @@
   "date": "",
   "comment": "Los dos relatos de la creación",
   "questions": [
-
     {
       "type": "multiple-choice",
       "questionText": "Seleccioná los sentidos que más claramente dan una idea de la superficie de lo que uno percibe:",
@@ -98,13 +97,13 @@
           "isCorrect": true
         }
       ],
-      "tip": "Gn 1,26 `«Hagamos al hombre a nuestra imagen y semejanza».`\n\n",
+      "tip": "Gn 1,26 `«Hagamos al hombre a nuestra imagen y semejanza».`\n\nCIC 342 La jerarquía de las criaturas está expresada por el orden de los 'seis días', que va de lo menos perfecto a lo más perfecto. Dios ama todas sus criaturas (cf Sal 145, 9), cuida de cada una, incluso de los pajarillos. Sin embargo Jesús dice: 'Vosotros valéis más que muchos pajarillos' (Lc 12, 6-7), o también: '¡Cuánto más vale un hombre que una oveja!' (Mt 12, 12).",
       "reflect": ""
     },
 
     {
       "type": "multiple-choice",
-      "questionText": "Gn 2,18 `El Señor Dios se dijo: «No es bueno que el hombre esté solo; voy a hacerle a alguien como él, que le ayude».`\n\nPara acompañar y ayudar al hombre Dios creó:",
+      "questionText": "Gn 2,18 `El Señor Dios se dijo: «No es bueno que el hombre esté solo; voy a hacerle a alguien como él, que le ayude».`\n\nSegún el Génesis 2, para acompañar y ayudar al hombre Dios creó:",
       "answerOptions": [
         {
           "answerText": "árboles del suelo",
@@ -140,7 +139,7 @@
       { "answerText": "la mujer", "isCorrect": true },
       { "answerText": "los Ángeles", "isCorrect": true }
       ],
-      "tip": "",
+      "tip": "(CIC 339) Las distintas criaturas, queridas en su ser propio, reflejan, cada una a su manera, un rayo de la sabiduría y de la bondad infinitas de Dios. Por esto, el hombre debe respetar la bondad propia de cada criatura para evitar un uso desordenado de las cosas, que desprecie al Creador y acarree consecuencias nefastas para los hombres y para su ambiente.",
       "reflect": ""
     },
         {
@@ -171,17 +170,24 @@
     },
     {
       "type": "true-false",
+      "questionText": "Juan Evangelista fue el mejor Hombre viejo que reflejó la luz de Dios.",
+      "correctAnswer": false,
+      "tip": "Con el bautismo, Jesús inagurará el Hombre nuevo, i.e. el Hombre capaz de portar el Espíritu de Dios.\n\nMt 11,11 `En verdad os digo que no ha nacido de mujer uno más grande que Juan el Bautista; aunque el más pequeño en el reino de los cielos es más grande que él.`\n\nJn 1,6 `Surgió un hombre enviado por Dios, que se llamaba Juan: este venía como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él. No era él la luz, sino el que daba testimonio de la luz. El Verbo era la luz verdadera, que alumbra a todo hombre, viniendo al mundo.`",
+      "reflect": ""
+    },
+   {
+      "type": "true-false",
       "questionText": "Con la concepción y nacimiento de Jesús la imagen de Dios aumentó en el Hombre.",
       "correctAnswer": false,
       "tip": "El misal dice que con su nacimiento Jesús restauró la naturaleza humana.\n\nCol 1,15 `Él es imagen del Dios invisible`\n\nJn 1,18 `A Dios nadie lo ha visto jamás: el Hijo único, que es Dios y está en el seno del Padre, es quien lo ha dado a conocer.`\n\nJn 14,8 `«Señor, muéstranos al Padre y nos basta». Jesús le replica: «Hace tanto que estoy con vosotros, ¿y no me conoces, Felipe? Quien me ha visto a mí ha visto al Padre.`",
       "reflect": "Sin Jesús, "
     },
-        {
+    {
       "type": "true-false",
-      "questionText": "Juan Evangelista fue el mejor Hombre viejo que reflejó la luz de Dios.",
+      "questionText": "Con la concepción y nacimiento de Jesús la semejanza de Dios aumentó en el Hombre.",
       "correctAnswer": false,
-      "tip": "Con el bautismo, Jesús inagurará el Hombre nuevo, i.e. el Hombre capaz de portar el Espíritu de Dios.\n\nMt 11,11 `En verdad os digo que no ha nacido de mujer uno más grande que Juan el Bautista; aunque el más pequeño en el reino de los cielos es más grande que él.`\n\nJn 1,6 `Surgió un hombre enviado por Dios, que se llamaba Juan: este venía como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él. No era él la luz, sino el que daba testimonio de la luz. El Verbo era la luz verdadera, que alumbra a todo hombre, viniendo al mundo.`",
-      "reflect": ""
+      "tip": "(**CIC 460**) Por creación, los ángeles son superiores al hombre por ser espíritus puros. Por redención, al encarnarse el Hijo de Dios, unió la naturaleza humana a su Persona Divina. Al llevar nuestra humanidad glorificada a la derecha del Padre, la naturaleza humana en Cristo quedó exaltada por encima de toda criatura, incluidos los coros angélicos.\n\nCol 1,15 `Él es imagen del Dios invisible`\n\nJn 1,18 `A Dios nadie lo ha visto jamás: el Hijo único, que es Dios y está en el seno del Padre, es quien lo ha dado a conocer.`\n\nJn 14,8 `«Señor, muéstranos al Padre y nos basta». Jesús le replica: «Hace tanto que estoy con vosotros, ¿y no me conoces, Felipe? Quien me ha visto a mí ha visto al Padre.`",
+      "reflect": "Sin Jesús, "
     }
   ]
 }
