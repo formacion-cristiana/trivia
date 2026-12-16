@@ -6,8 +6,12 @@
   "questions": [
     {
       "type": "multiple-choice",
-      "questionText": "Seleccioná los sentidos que más claramente dan una idea de la superficie de lo que uno percibe:",
+      "questionText": "Seleccioná dos sentidos que más claramente dan una idea de la superficie de lo que uno percibe:",
       "answerOptions": [
+        {
+          "answerText": "Gusto",
+          "isCorrect": false
+        },
         {
           "answerText": "Oido",
           "isCorrect": false
@@ -25,32 +29,8 @@
           "isCorrect": true
         }
       ],
-      "tip": "**Oido**: percepción de las vibraciones del aire.\n\n**Olfato**: percepción de los elementos químicos del aire.\n\n**Tacto**: percepción de la presión o rugosidad de la materia\n\n**Vista**: percepción de la luz reflejada en la materia.",
-      "reflect": "Gn 1,26 `«Hagamos al hombre a nuestra imagen y semejanza».`\n\nAl considerar que Dios nos creó a imagen y semejanza, ¿cuál de los dos aspectos -la imagen o la semejanza- es una característica superficial?, i.e. refleja atributos externos o de una menor dimensión."
-    },
-    {
-      "type": "multiple-choice",
-      "questionText": "Seleccioná los sentidos que más claramente dan una idea de la interioridad de lo que uno percibe:",
-      "answerOptions": [
-        {
-          "answerText": "Oido",
-          "isCorrect": true
-        },
-        {
-          "answerText": "Olfato",
-          "isCorrect": true
-        },
-        {
-          "answerText": "Tacto",
-          "isCorrect": false
-        },
-        {
-          "answerText": "Vista",
-          "isCorrect": false
-        }
-      ],
-      "tip": "**Oido**: percepción de las vibraciones del aire.\n\n**Olfato**: percepción de los elementos químicos del aire.\n\n**Tacto**: percepción de la presión o rugosidad de la materia\n\n**Vista**: percepción de la luz reflejada en la materia.\n\nLa interioridad de algo se puede entender como una propiedad volumétrica o como una propiedad que refleja la estructura interna.",
-      "reflect": "Gn 1,26 `«Hagamos al hombre a nuestra imagen y semejanza».`\n\nAl considerar que Dios nos creó a imagen y semejanza, ¿cuál de los dos aspectos -la imagen o la semejanza- es una característica estructural?, i.e. refleja atributos internos de la constitución"
+      "tip": "**Oido**: percepción de las vibraciones del aire.\n\n**Olfato**: percepción de los elementos químicos del aire.\n\n**Tacto**: percepción de la presión o rugosidad de la materia\n\n**Vista**: percepción de la luz reflejada en la materia.\n\nEn contraste con la percepción de una superficie se puede percibir la interioridad de algo, i.e. una propiedad volumétrica o una propiedad que refleja la estructura interna.",
+      "reflect": "Gn 1,26 `«Hagamos al hombre a nuestra imagen y semejanza».`\n\nAl considerar que Dios nos creó a imagen y semejanza,\n\n* ¿cuál de los dos aspectos -la imagen o la semejanza- es una característica superficial?, i.e. refleja atributos externos o de una menor dimensión."
     },
     {
       "type": "multiple-choice",
@@ -74,33 +54,8 @@
         }
       ],
       "tip": "Gn 1,26 `«Hagamos al hombre a nuestra imagen y semejanza».`\n\n",
-      "reflect": ""
+      "reflect": "En Heb 1,3 San Pablo dice que Jesús es reflejo de la gloria de Dios e impronta de su ser.\n\n* ¿Cuál de los términos 'ser reflejo' y 'ser impronta' asocias a ser imagen y cuál a ser semejante?"
     },
-    {
-      "type": "multiple-choice",
-      "questionText": "¿Cuáles cualidades humanas surgen al considerar que el Hombre es imagen de Dios?",
-      "answerOptions": [
-        {
-          "answerText": "Belleza",
-          "isCorrect": true
-        },
-        {
-          "answerText": "Bondad",
-          "isCorrect": true
-        },
-        {
-          "answerText": "Inocencia",
-          "isCorrect": false
-        },
-        {
-          "answerText": "Orden",
-          "isCorrect": true
-        }
-      ],
-      "tip": "Gn 1,26 `«Hagamos al hombre a nuestra imagen y semejanza».`\n\nCIC 342 La jerarquía de las criaturas está expresada por el orden de los 'seis días', que va de lo menos perfecto a lo más perfecto. Dios ama todas sus criaturas (cf Sal 145, 9), cuida de cada una, incluso de los pajarillos. Sin embargo Jesús dice: 'Vosotros valéis más que muchos pajarillos' (Lc 12, 6-7), o también: '¡Cuánto más vale un hombre que una oveja!' (Mt 12, 12).",
-      "reflect": ""
-    },
-
     {
       "type": "multiple-choice",
       "questionText": "Gn 2,18 `El Señor Dios se dijo: «No es bueno que el hombre esté solo; voy a hacerle a alguien como él, que le ayude».`\n\nSegún el Génesis 2, para acompañar y ayudar al hombre Dios creó:",
@@ -168,6 +123,29 @@
       "tip": "Gn 2,22 `el Señor Dios formó, de la costilla que había sacado de Adán, una mujer, y se la presentó a Adán. Adán dijo: «¡Esta sí que es hueso de mis huesos y carne de mi carne!`",
       "reflect": ""
     },
+        {
+    "type": "ordering",
+    "questionText": "Odenar de mayor a menor (arriba hacia abajo) la jerarquía de las criaturas en el Génesis:",
+    "correctAnswer": [
+      "los Ángeles",
+      "la mujer",
+      "bestias del campo",
+      "árboles del suelo"],
+    "tip":"**CIC 342**: La jerarquía de las criaturas está expresada por el orden de los 'seis días', que va de lo menos perfecto a lo más perfecto. Dios ama todas sus criaturas (cf Sal 145, 9), cuida de cada una, incluso de los pajarillos. Sin embargo Jesús dice: 'Vosotros valéis más que muchos pajarillos' (Lc 12, 6-7), o también: '¡Cuánto más vale un hombre que una oveja!' (Mt 12, 12).",
+    "reflect": ""
+    },
+        {
+    "type": "ordering",
+    "questionText": "Odenar de mayor a menor (arriba hacia abajo) la jerarquía de las criaturas hoy:",
+    "correctAnswer": [
+      "la mujer",
+      "los Ángeles",
+      "bestias del campo",
+      "árboles del suelo"],
+    "tip":"De la Carta de san Juan Pablo II, papa, en el VII centenario de la santa Casa de Loreto (Carta a Mons. P. Macchi, 15 de agosto de 1993: Insegnamenti di Giovanni Paolo II, XVI/2, 526-537):\n\nEl justo esfuerzo de nuestros tiempos por reconocer el lugar de la mujer en la Iglesia y en la sociedad, encuentra aquí también una oportunidad muy adecuada para una profundización. Por el hecho de que Dios envió a su Hijo nacido de una mujer, puede decirse que cada mujer fue elevada, en María, a una dignidad insuperable y fuera de toda comparación",
+    "reflect": ""
+    },
+
     {
       "type": "true-false",
       "questionText": "Juan Evangelista fue el mejor Hombre viejo que reflejó la luz de Dios.",
@@ -175,19 +153,12 @@
       "tip": "Con el bautismo, Jesús inagurará el Hombre nuevo, i.e. el Hombre capaz de portar el Espíritu de Dios.\n\nMt 11,11 `En verdad os digo que no ha nacido de mujer uno más grande que Juan el Bautista; aunque el más pequeño en el reino de los cielos es más grande que él.`\n\nJn 1,6 `Surgió un hombre enviado por Dios, que se llamaba Juan: este venía como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él. No era él la luz, sino el que daba testimonio de la luz. El Verbo era la luz verdadera, que alumbra a todo hombre, viniendo al mundo.`",
       "reflect": ""
     },
-   {
-      "type": "true-false",
-      "questionText": "Con la concepción y nacimiento de Jesús la imagen de Dios aumentó en el Hombre.",
-      "correctAnswer": false,
-      "tip": "El misal dice que con su nacimiento Jesús restauró la naturaleza humana.\n\nCol 1,15 `Él es imagen del Dios invisible`\n\nJn 1,18 `A Dios nadie lo ha visto jamás: el Hijo único, que es Dios y está en el seno del Padre, es quien lo ha dado a conocer.`\n\nJn 14,8 `«Señor, muéstranos al Padre y nos basta». Jesús le replica: «Hace tanto que estoy con vosotros, ¿y no me conoces, Felipe? Quien me ha visto a mí ha visto al Padre.`",
-      "reflect": "Sin Jesús, "
-    },
     {
       "type": "true-false",
       "questionText": "Con la concepción y nacimiento de Jesús la semejanza de Dios aumentó en el Hombre.",
       "correctAnswer": false,
-      "tip": "(**CIC 460**) Por creación, los ángeles son superiores al hombre por ser espíritus puros. Por redención, al encarnarse el Hijo de Dios, unió la naturaleza humana a su Persona Divina. Al llevar nuestra humanidad glorificada a la derecha del Padre, la naturaleza humana en Cristo quedó exaltada por encima de toda criatura, incluidos los coros angélicos.\n\nCol 1,15 `Él es imagen del Dios invisible`\n\nJn 1,18 `A Dios nadie lo ha visto jamás: el Hijo único, que es Dios y está en el seno del Padre, es quien lo ha dado a conocer.`\n\nJn 14,8 `«Señor, muéstranos al Padre y nos basta». Jesús le replica: «Hace tanto que estoy con vosotros, ¿y no me conoces, Felipe? Quien me ha visto a mí ha visto al Padre.`",
-      "reflect": "Sin Jesús, "
+      "tip": "(**CIC 460**) 'El Hijo Unigénito de Dios, queriendo hacernos partícipes de su divinidad, asumió nuestra naturaleza, para que, habiéndose hecho hombre, hiciera dioses a los hombres' (Santo Tomás de Aquino, Oficio de la festividad del Corpus, Of. de Maitines, primer Nocturno, Lectura I).\n\nPor creación, los ángeles son superiores al hombre por ser espíritus puros. Por redención, al encarnarse el Hijo de Dios, unió la naturaleza humana a su Persona Divina. Al llevar nuestra humanidad glorificada a la derecha del Padre, la naturaleza humana en Cristo quedó exaltada por encima de toda criatura, incluidos los coros angélicos.",
+      "reflect": ""
     }
   ]
 }
