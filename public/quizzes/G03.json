@@ -29,8 +29,20 @@
           "isCorrect": true
         }
       ],
-      "tip": "**Oido**: percepción de las vibraciones del aire.\n\n**Olfato**: percepción de los elementos químicos del aire.\n\n**Tacto**: percepción de la presión o rugosidad de la materia\n\n**Vista**: percepción de la luz reflejada en la materia.\n\nEn contraste con la percepción de una superficie se puede percibir la interioridad de algo, i.e. una propiedad volumétrica o una propiedad que refleja la estructura interna.",
+      "tip": "**Gusto**: percepción de los elementos químicos en un líquido.\n\n**Oido**: percepción de las vibraciones del aire.\n\n**Olfato**: percepción de los elementos químicos del aire.\n\n**Tacto**: percepción de la presión o rugosidad de la materia\n\n**Vista**: percepción de la luz reflejada en la materia.\n\nEn contraste con la percepción de una superficie se puede percibir la interioridad de algo, i.e. una propiedad volumétrica o una propiedad que refleja la estructura interna.",
       "reflect": "Gn 1,26 `«Hagamos al hombre a nuestra imagen y semejanza».`\n\nAl considerar que Dios nos creó a imagen y semejanza,\n\n* ¿cuál de los dos aspectos -la imagen o la semejanza- es una característica superficial?, i.e. refleja atributos externos o de una menor dimensión."
+    },
+            {
+    "type": "ordering",
+    "questionText": "Odenar de mayor a menor (arriba hacia abajo) la jerarquía de las criaturas en el Génesis:",
+    "correctAnswer": [
+      "los Ángeles",
+      "la mujer",
+      "bestias del campo",
+      "pájaros del cielo",      
+      "árboles del suelo"],
+    "tip":"**CIC 342**: La jerarquía de las criaturas está expresada por el orden de los 'seis días', que va de lo menos perfecto a lo más perfecto. Dios ama todas sus criaturas (cf Sal 145, 9), cuida de cada una, incluso de los pajarillos. Sin embargo Jesús dice: 'Vosotros valéis más que muchos pajarillos' (Lc 12, 6-7), o también: '¡Cuánto más vale un hombre que una oveja!' (Mt 12, 12).\n\nEn el génesis no habla de la creación de los ángeles, pero recordá que son seres espirituales 'perfectos', i.e. todo lo que pueden hacer lo hacen lo mejor posible.",
+    "reflect": ""
     },
     {
       "type": "multiple-choice",
@@ -50,15 +62,15 @@
         },
         {
           "answerText": "Capacidad de pensar y hablar",
-          "isCorrect": false
+          "isCorrect": true
         }
       ],
       "tip": "Gn 1,26 `«Hagamos al hombre a nuestra imagen y semejanza».`\n\n",
-      "reflect": "En Heb 1,3 San Pablo dice que Jesús es reflejo de la gloria de Dios e impronta de su ser.\n\n* ¿Cuál de los términos 'ser reflejo' y 'ser impronta' asocias a ser imagen y cuál a ser semejante?"
+      "reflect": "En **Heb 1,3** San Pablo dice que Jesús es reflejo de la gloria de Dios e impronta de su ser.\n\n* ¿Cuál de los términos 'ser reflejo' y 'ser impronta' asocias a ser imagen y cuál a ser semejante?"
     },
     {
       "type": "multiple-choice",
-      "questionText": "Gn 2,18 `El Señor Dios se dijo: «No es bueno que el hombre esté solo; voy a hacerle a alguien como él, que le ayude».`\n\nSegún el Génesis 2, para acompañar y ayudar al hombre Dios creó:",
+      "questionText": "Gn 2,18 `El Señor Dios se dijo: «No es bueno que el hombre esté solo; voy a hacerle a alguien como él, que le ayude».`\n\nSegún el segundo relato de la creación, para acompañar y ayudar al hombre Dios creó:",
       "answerOptions": [
         {
           "answerText": "árboles del suelo",
@@ -81,7 +93,7 @@
           "isCorrect": false
         }
       ],
-      "tip": "Gn 2,19-22 `Entonces el Señor Dios modeló de la tierra todas las bestias del campo y todos los pájaros del cielo, y se los presentó a Adán, para ver qué nombre les ponía. Y cada ser vivo llevaría el nombre que Adán le pusiera. Así Adán puso nombre a todos los ganados, a los pájaros del cielo y a las bestias del campo; pero no encontró ninguno como él, que le ayudase. Entonces el Señor Dios hizo caer un letargo sobre Adán, que se durmió; le sacó una costilla, y le cerró el sitio con carne. Y el Señor Dios formó, de la costilla que había sacado de Adán, una mujer, y se la presentó a Adán.`",
+      "tip": "Gn 2,8 `Luego el Señor Dios plantó un jardín en Edén, hacia Oriente, y colocó en él al hombre que había modelado. El Señor Dios hizo brotar del suelo toda clase de árboles hermosos.`\n\nGn 2,18 `El Señor Dios se dijo: «No es bueno que el hombre esté solo; voy a hacerle a alguien como él, que le ayude».`\n\nGn 2,19-22 `Entonces el Señor Dios modeló de la tierra todas las bestias del campo y todos los pájaros del cielo, y se los presentó a Adán, para ver qué nombre les ponía. Y cada ser vivo llevaría el nombre que Adán le pusiera. Así Adán puso nombre a todos los ganados, a los pájaros del cielo y a las bestias del campo; pero no encontró ninguno como él, que le ayudase. Entonces el Señor Dios hizo caer un letargo sobre Adán, que se durmió; le sacó una costilla, y le cerró el sitio con carne. Y el Señor Dios formó, de la costilla que había sacado de Adán, una mujer, y se la presentó a Adán.`",
       "reflect": "Gn 2,21 `Adán puso nombre a todos los ganados, a los pájaros del cielo y a las bestias del campo; pero no encontró ninguno como él`\n\nEn el mundo bíblico, poner nombre no es un detalle decorativo: expresa la capacidad humana de crear símbolos: una palabra que evoque todo el contenido de un ser."
     },
         {
@@ -94,7 +106,20 @@
       { "answerText": "la mujer", "isCorrect": true },
       { "answerText": "los Ángeles", "isCorrect": true }
       ],
-      "tip": "(CIC 339) Las distintas criaturas, queridas en su ser propio, reflejan, cada una a su manera, un rayo de la sabiduría y de la bondad infinitas de Dios. Por esto, el hombre debe respetar la bondad propia de cada criatura para evitar un uso desordenado de las cosas, que desprecie al Creador y acarree consecuencias nefastas para los hombres y para su ambiente.",
+      "tip": "(**CIC 339**) Las distintas criaturas, queridas en su ser propio, **reflejan**, cada una a su manera, un rayo de la sabiduría y de la bondad infinitas de Dios. Por esto, el hombre debe respetar la bondad propia de cada criatura para evitar un uso desordenado de las cosas, que desprecie al Creador y acarree consecuencias nefastas para los hombres y para su ambiente.",
+      "reflect": ""
+    },
+      {
+      "type": "multiple-choice",
+      "questionText": "¿Cuales criaturas fueron creadas a semejanza del Hombre?",
+      "answerOptions": [
+      { "answerText": "árboles del suelo", "isCorrect": false },
+      { "answerText": "bestias del campo", "isCorrect": false },
+      { "answerText": "pájaros del cielo", "isCorrect": false },
+      { "answerText": "la mujer", "isCorrect": true },
+      { "answerText": "los Ángeles", "isCorrect": false }
+      ],
+      "tip": "Gn 2,18 `El Señor Dios se dijo: «No es bueno que el hombre esté solo; voy a hacerle a alguien como él, que le ayude». Entonces el Señor Dios modeló de la tierra todas las bestias del campo y todos los pájaros del cielo, y se los presentó a Adán,* pero **no encontró ninguno como él**, que le ayudase.`\n\nDe aquí concluimos que las bestias del campo y los pájaros del cielo no fueron creadas a semejanza del Hombre.\n\nGn 2,22 `el Señor Dios formó, de la costilla que había sacado de Adán, una mujer, y se la presentó a Adán. Adán dijo: «¡Esta sí que es hueso de mis huesos y carne de mi carne!`",
       "reflect": ""
     },
         {
@@ -107,33 +132,11 @@
       { "answerText": "la mujer", "isCorrect": true },
       { "answerText": "los Ángeles", "isCorrect": true }
       ],
-      "tip": "Gn 2,18 `El Señor Dios se dijo: «No es bueno que el hombre esté solo; voy a hacerle a alguien como él, que le ayude». Entonces el Señor Dios modeló de la tierra todas las bestias del campo y todos los pájaros del cielo, y se los presentó a Adán,* pero no encontró ninguno como él, que le ayudase.`",
+      "tip": "Gn 1,26 `«Hagamos al hombre a nuestra imagen y semejanza».`\n\nComo sabemos que el Hombre fue creado a semejanza de Dios, para ver cuales criaturas fueron creadas a semejanza de Dios, podemos ver cuales fueron creadas a semejanza del Hombre (propiedad transitiva).",
       "reflect": ""
     },
-            {
-      "type": "multiple-choice",
-      "questionText": "¿Cuales criaturas fueron creadas a semejanza del Hombre?",
-      "answerOptions": [
-      { "answerText": "árboles del suelo", "isCorrect": false },
-      { "answerText": "bestias del campo", "isCorrect": false },
-      { "answerText": "pájaros del cielo", "isCorrect": false },
-      { "answerText": "la mujer", "isCorrect": true },
-      { "answerText": "los Ángeles", "isCorrect": false }
-      ],
-      "tip": "Gn 2,22 `el Señor Dios formó, de la costilla que había sacado de Adán, una mujer, y se la presentó a Adán. Adán dijo: «¡Esta sí que es hueso de mis huesos y carne de mi carne!`",
-      "reflect": ""
-    },
-        {
-    "type": "ordering",
-    "questionText": "Odenar de mayor a menor (arriba hacia abajo) la jerarquía de las criaturas en el Génesis:",
-    "correctAnswer": [
-      "los Ángeles",
-      "la mujer",
-      "bestias del campo",
-      "árboles del suelo"],
-    "tip":"**CIC 342**: La jerarquía de las criaturas está expresada por el orden de los 'seis días', que va de lo menos perfecto a lo más perfecto. Dios ama todas sus criaturas (cf Sal 145, 9), cuida de cada una, incluso de los pajarillos. Sin embargo Jesús dice: 'Vosotros valéis más que muchos pajarillos' (Lc 12, 6-7), o también: '¡Cuánto más vale un hombre que una oveja!' (Mt 12, 12).",
-    "reflect": ""
-    },
+
+
         {
     "type": "ordering",
     "questionText": "Odenar de mayor a menor (arriba hacia abajo) la jerarquía de las criaturas hoy:",
@@ -150,14 +153,14 @@
       "type": "true-false",
       "questionText": "Juan Evangelista fue el mejor Hombre viejo que reflejó la luz de Dios.",
       "correctAnswer": false,
-      "tip": "Con el bautismo, Jesús inagurará el Hombre nuevo, i.e. el Hombre capaz de portar el Espíritu de Dios.\n\nMt 11,11 `En verdad os digo que no ha nacido de mujer uno más grande que Juan el Bautista; aunque el más pequeño en el reino de los cielos es más grande que él.`\n\nJn 1,6 `Surgió un hombre enviado por Dios, que se llamaba Juan: este venía como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él. No era él la luz, sino el que daba testimonio de la luz. El Verbo era la luz verdadera, que alumbra a todo hombre, viniendo al mundo.`",
-      "reflect": ""
+      "tip": "Con el bautismo, Jesús inagurará el Hombre nuevo, i.e. el Hombre nacido del Espíritu de Dios, capaz de portar el Espíritu de Dios.\n\nMt 11,11 `En verdad os digo que no ha nacido de mujer uno más grande que Juan el Bautista; aunque el más pequeño en el reino de los cielos es más grande que él.`\n\nAquí Juan Evangelista escribe sobre Juan el Bautista, enviado a reflejar la luz de Dios:\n\nJn 1,6 `Surgió un hombre enviado por Dios, que se llamaba Juan: este venía como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él. No era él la luz, sino el que daba testimonio de la luz. El Verbo era la luz verdadera, que alumbra a todo hombre, viniendo al mundo.`",
+      "reflect": "Tanto Juan Evangelista como Juan el Bautista están ligados fuertemente a María. ¿De qué manera?"
     },
     {
       "type": "true-false",
       "questionText": "Con la concepción y nacimiento de Jesús la semejanza de Dios aumentó en el Hombre.",
-      "correctAnswer": false,
-      "tip": "(**CIC 460**) 'El Hijo Unigénito de Dios, queriendo hacernos partícipes de su divinidad, asumió nuestra naturaleza, para que, habiéndose hecho hombre, hiciera dioses a los hombres' (Santo Tomás de Aquino, Oficio de la festividad del Corpus, Of. de Maitines, primer Nocturno, Lectura I).\n\nPor creación, los ángeles son superiores al hombre por ser espíritus puros. Por redención, al encarnarse el Hijo de Dios, unió la naturaleza humana a su Persona Divina. Al llevar nuestra humanidad glorificada a la derecha del Padre, la naturaleza humana en Cristo quedó exaltada por encima de toda criatura, incluidos los coros angélicos.",
+      "correctAnswer": true,
+      "tip": "(**CIC 460**) 'El Hijo Unigénito de Dios, queriendo hacernos partícipes de su divinidad, asumió nuestra naturaleza, para que, habiéndose hecho hombre, hiciera dioses a los hombres' (Santo Tomás de Aquino).\n\nPor **creación**, los ángeles son superiores al hombre por ser espíritus puros. Por **redención**, al encarnarse el Hijo de Dios, unió la naturaleza humana a su Persona Divina. Al llevar nuestra humanidad glorificada a la derecha del Padre, la naturaleza humana en Cristo quedó exaltada por encima de toda criatura, incluidos los coros angélicos.",
       "reflect": ""
     }
   ]
